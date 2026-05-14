@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panduan Manufaktur Indonesia 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0e17;--bg2:#111827;--bg3:#1a2234;--border:rgba(100,180,255,0.12);--border2:rgba(100,180,255,0.22);--accent:#00d4aa;--accent2:#0ea5e9;--accent3:#f59e0b;--text:#e8f0fe;--text2:#94a3b8;--text3:#4a5d6e;--green:#10b981;--red:#ef4444;--orange:#f97316;--purple:#8b5cf6}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.65;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Syne',sans-serif;letter-spacing:-0.02em}
+::-webkit-scrollbar{width:5px;height:5px}::-webkit-scrollbar-track{background:var(--bg2)}::-webkit-scrollbar-thumb{background:var(--accent);border-radius:3px}
+#pt{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:999;width:0;transition:width .1s}
+.header{position:sticky;top:0;z-index:100;background:rgba(10,14,23,.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.hi{max-width:1400px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 2rem;gap:12px}
+.logo{font-family:'Syne',sans-serif;font-weight:800;font-size:18px;color:var(--text);display:flex;align-items:center;gap:10px;white-space:nowrap;flex-shrink:0}
+.ld{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+.nav{display:flex;gap:4px;flex-wrap:nowrap}
+.nb{background:none;border:none;color:var(--text2);font-family:'DM Sans',sans-serif;font-size:13px;padding:6px 12px;border-radius:8px;cursor:pointer;transition:all .2s;white-space:nowrap}
+.nb:hover,.nb.active{background:rgba(0,212,170,.12);color:var(--accent)}
+.bm{background:linear-gradient(135deg,rgba(0,212,170,.15),rgba(14,165,233,.15));border:1px solid var(--border2);border-radius:20px;padding:4px 14px;font-size:12px;color:var(--accent);font-weight:500;white-space:nowrap;flex-shrink:0}
+.hero{max-width:1400px;margin:0 auto;padding:3rem 2rem 1.5rem}
+.ht{display:inline-flex;align-items:center;gap:8px;background:rgba(0,212,170,.08);border:1px solid rgba(0,212,170,.25);border-radius:20px;padding:5px 16px;font-size:12px;color:var(--accent);margin-bottom:1.25rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase}
+.ht::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent);animation:blink 2s infinite;flex-shrink:0}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-size:clamp(1.8rem,4vw,3.2rem);font-weight:800;line-height:1.1;color:#fff;margin-bottom:.75rem}
+.hero h1 span{color:var(--accent)}
+.hero p{font-size:15px;color:var(--text2);max-width:600px;margin-bottom:1.5rem}
+.hs{display:flex;gap:2rem;flex-wrap:wrap}
+.sn{font-family:'Syne',sans-serif;font-size:1.8rem;font-weight:800;color:#fff;line-height:1}
+.sl{font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:.05em;margin-top:2px}
+.mr{max-width:1400px;margin:0 auto;padding:0 2rem 1.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.mc{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:1.25rem;position:relative;overflow:hidden}
+.mc::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.mv{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:#fff;margin-bottom:2px}
+.ml{font-size:12px;color:var(--text2)}.ms{font-size:11px;color:var(--text3);margin-top:3px}
+.page{display:none}.page.active{display:block}
+.sec{max-width:1400px;margin:0 auto;padding:1.25rem 2rem}
+.sh{display:flex;align-items:center;gap:12px;margin-bottom:1.25rem}
+.snum{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;background:rgba(0,212,170,.08);border:1px solid rgba(0,212,170,.2);padding:3px 10px;border-radius:4px}
+.stitle{font-size:1.2rem;font-weight:700;color:#fff}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.cc{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:1.25rem;cursor:pointer;transition:all .2s;position:relative;overflow:hidden}
+.cc:hover{border-color:var(--border2);transform:translateY(-2px)}
+.cb{position:absolute;bottom:0;left:0;right:0;height:3px;opacity:0;transition:opacity .2s}
+.cc:hover .cb{opacity:1}
+.ci{font-size:22px;margin-bottom:.6rem}
+.cn{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;color:#fff;margin-bottom:3px}
+.cd{font-size:12px;color:var(--text2);margin-bottom:.75rem;line-height:1.5}
+.cm{display:grid;grid-template-columns:1fr 1fr;gap:3px;font-size:11px;color:var(--text3);margin-bottom:.75rem}
+.cm .cmv{color:var(--text2)}
+.sr{display:flex;align-items:center;gap:8px}
+.sbo{flex:1;height:4px;background:rgba(255,255,255,.07);border-radius:2px;overflow:hidden}
+.sbi{height:100%;border-radius:2px}
+.stx{font-family:'Syne',sans-serif;font-size:13px;font-weight:700}
+.tw{background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.tt{display:flex;align-items:center;gap:8px;padding:.875rem 1.25rem;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.ts{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:7px 12px;color:var(--text);font-family:'DM Sans',sans-serif;font-size:13px;width:200px;outline:none;transition:border-color .2s}
+.ts:focus{border-color:var(--accent)}.ts::placeholder{color:var(--text3)}
+.fb{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:5px 11px;color:var(--text2);font-size:12px;cursor:pointer;transition:all .2s;white-space:nowrap;font-family:'DM Sans',sans-serif}
+.fb:hover,.fb.active{background:rgba(0,212,170,.12);border-color:rgba(0,212,170,.3);color:var(--accent)}
+.to{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead tr{background:var(--bg3)}
+th{padding:9px 12px;text-align:left;color:var(--text3);font-weight:500;font-family:'Syne',sans-serif;font-size:10px;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+th:first-child{padding-left:18px}
+td{padding:9px 12px;border-bottom:1px solid var(--border);color:var(--text2);vertical-align:middle}
+td:first-child{padding-left:18px;color:var(--text)}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(255,255,255,.015)}
+.badge{display:inline-flex;align-items:center;font-size:11px;padding:2px 7px;border-radius:5px;font-weight:500;white-space:nowrap}
+.badge-rendah{background:rgba(16,185,129,.1);color:#10b981;border:1px solid rgba(16,185,129,.2)}
+.badge-sedang{background:rgba(245,158,11,.1);color:#f59e0b;border:1px solid rgba(245,158,11,.2)}
+.badge-tinggi{background:rgba(239,68,68,.1);color:#ef4444;border:1px solid rgba(239,68,68,.2)}
+.cp{display:inline-block;font-size:10px;padding:2px 7px;border-radius:4px;background:rgba(255,255,255,.05);color:var(--text3);border:1px solid var(--border)}
+.sw{display:flex;align-items:center;gap:6px}
+.sb{flex:1;height:5px;background:rgba(255,255,255,.06);border-radius:3px;overflow:hidden;min-width:55px}
+.sf{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.sv{font-size:12px;font-weight:700;color:var(--accent);min-width:26px}
+.tl{display:flex;flex-direction:column;gap:12px}
+.tc{background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden;transition:border-color .2s}
+.tc:hover{border-color:var(--border2)}
+.th{display:flex;align-items:center;gap:14px;padding:1.1rem 1.4rem;cursor:pointer;user-select:none}
+.rc{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:17px;font-weight:800;flex-shrink:0}
+.r1{background:rgba(0,212,170,.15);color:#00d4aa;border:1px solid rgba(0,212,170,.3)}
+.r2{background:rgba(14,165,233,.15);color:#0ea5e9;border:1px solid rgba(14,165,233,.3)}
+.r3{background:rgba(245,158,11,.15);color:#f59e0b;border:1px solid rgba(245,158,11,.3)}
+.r4,.r5,.r6,.r7,.r8,.r9,.r10{background:rgba(255,255,255,.04);color:var(--text2);border:1px solid var(--border)}
+.ti{flex:1;min-width:0}
+.tn{font-family:'Syne',sans-serif;font-size:15px;font-weight:700;color:#fff;margin-bottom:3px}
+.tm{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tb{padding:0 1.4rem 1.25rem;display:none;border-top:1px solid var(--border)}
+.tb.open{display:block}
+.chv{margin-left:auto;transition:transform .3s;color:var(--text3);font-size:16px;flex-shrink:0}
+.chv.open{transform:rotate(180deg)}
+.dg4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:1rem 0}
+.ds{background:var(--bg3);border-radius:10px;padding:.875rem}
+.dsv{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;color:#fff;margin-bottom:2px}
+.dsl{font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.04em}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:.75rem}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:.75rem}
+.ib{border-radius:10px;padding:.875rem 1rem;font-size:13px;line-height:1.6}
+.id{background:rgba(239,68,68,.06);border:1px solid rgba(239,68,68,.15);color:#fca5a5}
+.is{background:rgba(16,185,129,.06);border:1px solid rgba(16,185,129,.15);color:#6ee7b7}
+.ii{background:rgba(14,165,233,.06);border:1px solid rgba(14,165,233,.15);color:#7dd3fc}
+.iw{background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.15);color:#fcd34d}
+.il{font-family:'Syne',sans-serif;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px;opacity:.7}
+.stb{width:100%;border-collapse:collapse;font-size:12px;margin-top:.75rem}
+.stb th{background:var(--bg3);padding:7px 12px;text-align:left;color:var(--text3);font-weight:500;font-size:10px;text-transform:uppercase;letter-spacing:.05em}
+.stb td{padding:7px 12px;border-bottom:1px solid var(--border);color:var(--text2)}
+.stb tr:last-child td{border-bottom:none}
+.sg{color:#10b981;font-weight:600}.sb2{color:#60a5fa;font-weight:600}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.rcard{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:1.4rem;transition:all .2s}
+.rcard:hover{border-color:var(--border2);transform:translateY(-2px)}
+.ri{font-size:26px;margin-bottom:.6rem}
+.rcat{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--text3);margin-bottom:3px;font-weight:600}
+.rn{font-family:'Syne',sans-serif;font-size:16px;font-weight:700;color:#fff;margin-bottom:.4rem}
+.rd{font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:.6rem}
+.rt{background:var(--bg3);border-radius:8px;padding:.7rem .875rem;font-size:12px;color:var(--accent);border-left:2px solid var(--accent)}
+.btr{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.25rem;border-bottom:1px solid var(--border);padding-bottom:.75rem}
+.btb{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:7px 13px;color:var(--text2);font-family:'DM Sans',sans-serif;font-size:12px;cursor:pointer;transition:all .2s;white-space:nowrap}
+.btb:hover,.btb.active{background:rgba(0,212,170,.12);border-color:rgba(0,212,170,.3);color:var(--accent)}
+.bp{display:none}.bp.active{display:block}
+.bsc{background:var(--bg2);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.bsh{display:flex;align-items:center;gap:12px;padding:.875rem 1rem;cursor:pointer;user-select:none;transition:background .15s}
+.bsh:hover{background:rgba(255,255,255,.02)}
+.bsn{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:13px;font-weight:700;flex-shrink:0}
+.bsi{font-size:18px;flex-shrink:0}
+.bsf{flex:1}
+.bst{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;color:#fff}
+.bsd2{font-size:11px;color:var(--text3);margin-top:1px}
+.bc{color:var(--text3);font-size:14px;transition:transform .3s;flex-shrink:0}
+.bc.open{transform:rotate(180deg)}
+.bsb{display:none;padding:.875rem 1rem 1rem;border-top:1px solid var(--border);background:var(--bg3)}
+.bsb.open{display:block}
+.bco{height:8px;border-left:2px dashed rgba(100,180,255,.1);margin-left:calc(1rem + 17px)}
+.ic{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:1.25rem}
+.row{display:flex;justify-content:space-between;align-items:baseline;padding:6px 0;border-bottom:.5px solid var(--border);font-size:13px}
+.row:last-child{border-bottom:none}
+.rk{color:var(--text2);flex:0 0 55%}
+.rv{color:var(--text);font-weight:500;text-align:right}
+.footer{max-width:1400px;margin:0 auto;padding:1.5rem 2rem;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.footer p{font-size:12px;color:var(--text3)}
+.gl1{position:fixed;top:-20%;right:-10%;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,170,.03),transparent 70%);pointer-events:none;z-index:0}
+.gl2{position:fixed;bottom:-20%;left:-10%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(14,165,233,.03),transparent 70%);pointer-events:none;z-index:0}
+.mnav{display:none;padding:.75rem 1rem;gap:5px;flex-wrap:wrap;background:var(--bg2);border-bottom:1px solid var(--border)}
+@media(max-width:900px){
+  .mnav{display:flex}.nav{display:none}
+  .mr{grid-template-columns:1fr 1fr}.dg4{grid-template-columns:1fr 1fr}
+  .g3{grid-template-columns:1fr}.g2{grid-template-columns:1fr}
+}
+@media(max-width:500px){.mr{grid-template-columns:1fr}}
+.mnav .nb{flex:1;min-width:80px;text-align:center;font-size:11px;padding:5px 4px}
+</style>
+</head>
+<body>
+<div class="gl1"></div><div class="gl2"></div>
+<div id="pt"></div>
+<header class="header">
+  <div class="hi">
+    <div class="logo"><div class="ld"></div>ManufakturID 2026</div>
+    <nav class="nav">
+      <button class="nb active" data-page="overview">Kategori</button>
+      <button class="nb" data-page="tabel">50 Ide Lengkap</button>
+      <button class="nb" data-page="top10">Top 10</button>
+      <button class="nb" data-page="rekomendasi">Rekomendasi</button>
+      <button class="nb" data-page="bataringan">🧱 Blueprint Bata Ringan</button>
+    </nav>
+    <div class="bm">Modal Rp1–5 Miliar</div>
+  </div>
+</header>
+<div class="mnav">
+  <button class="nb active" data-page="overview">Kategori</button>
+  <button class="nb" data-page="tabel">50 Ide</button>
+  <button class="nb" data-page="top10">Top 10</button>
+  <button class="nb" data-page="rekomendasi">Rekomendasi</button>
+  <button class="nb" data-page="bataringan">🧱 Bata Ringan</button>
+</div>
+<section class="hero" style="position:relative;z-index:1">
+  <div class="ht">Analisis Konsultan Industri · Indonesia 2026</div>
+  <h1>Panduan Usaha <span>Manufaktur</span><br>Indonesia 2026</h1>
+  <p>50 ide pabrikasi UMKM dengan modal Rp1–5 miliar. Dianalisis berdasarkan risiko, margin, serapan pasar, dan potensi jangka panjang.</p>
+  <div class="hs">
+    <div><div class="sn">50</div><div class="sl">Ide Bisnis</div></div>
+    <div><div class="sn">10</div><div class="sl">Kategori</div></div>
+    <div><div class="sn">8.8</div><div class="sl">Skor Tertinggi</div></div>
+    <div><div class="sn">18 bln</div><div class="sl">Rata-rata BEP</div></div>
+  </div>
+</section>
+<div class="mr" style="position:relative;z-index:1">
+  <div class="mc"><div class="mv">Rp1–5M</div><div class="ml">Range modal awal</div><div class="ms">Realistis untuk UMKM</div></div>
+  <div class="mc"><div class="mv">35–55%</div><div class="ml">Margin kotor terbaik</div><div class="ms">Food &amp; Agriculture</div></div>
+  <div class="mc"><div class="mv">10–14 bln</div><div class="ml">BEP tercepat</div><div class="ms">Tahu/tempe &amp; bambu</div></div>
+  <div class="mc"><div class="mv">Tier 2–3</div><div class="ml">Target lokasi ideal</div><div class="ms">Kota &amp; kabupaten</div></div>
+</div>
+<!-- PAGES -->
+<div class="page active" id="page-overview" style="position:relative;z-index:1">
+  <div class="sec"><div class="sh"><span class="snum">01</span><span class="stitle">10 Kategori Industri</span></div><div class="cg" id="catGrid"></div></div>
+</div>
+<div class="page" id="page-tabel" style="position:relative;z-index:1">
+  <div class="sec">
+    <div class="sh"><span class="snum">02</span><span class="stitle">50 Ide Manufaktur Lengkap</span></div>
+    <div class="tw">
+      <div class="tt">
+        <input class="ts" id="searchInput" placeholder="Cari nama bisnis..." oninput="filterTable()">
+        <button class="fb active" data-filter="all">Semua</button>
+        <button class="fb" data-filter="Food">Food</button>
+        <button class="fb" data-filter="Frozen">Frozen</button>
+        <button class="fb" data-filter="Agri">Agri</button>
+        <button class="fb" data-filter="Build">Building</button>
+        <button class="fb" data-filter="Consumer">Consumer</button>
+        <button class="fb" data-filter="Pack">Packaging</button>
+        <button class="fb" data-filter="Chem">Chemical</button>
+        <button class="fb" data-filter="Text">Textile</button>
+        <button class="fb" data-filter="House">Household</button>
+        <button class="fb" data-filter="Ind">Industrial</button>
+      </div>
+      <div class="to"><table><thead><tr>
+        <th>#</th><th>Nama Bisnis</th><th>Kat.</th><th>Produk Utama</th><th>Modal</th>
+        <th>Risiko</th><th>Serapan</th><th>Margin</th><th>Repeat</th><th>TK</th><th>BEP</th><th>Skor</th>
+      </tr></thead><tbody id="tableBody"></tbody></table></div>
+    </div>
+  </div>
+</div>
+<div class="page" id="page-top10" style="position:relative;z-index:1">
+  <div class="sec">
+    <div class="sh"><span class="snum">03</span><span class="stitle">Top 10 Bisnis Manufaktur Terbaik</span></div>
+    <p style="color:var(--text2);font-size:13px;margin-bottom:1.25rem">Ranking: demand terbesar + risiko terkecil + cashflow tercepat + kemudahan operasional. <strong style="color:var(--accent)">Klik kartu</strong> untuk detail lengkap.</p>
+    <div class="tl" id="top10List"></div>
+  </div>
+</div>
+<div class="page" id="page-rekomendasi" style="position:relative;z-index:1">
+  <div class="sec">
+    <div class="sh"><span class="snum">04</span><span class="stitle">Rekomendasi Khusus</span></div>
+    <div class="rg" id="rekGrid"></div>
+  </div>
+  <div class="sec">
+    <div class="sh"><span class="snum">05</span><span class="stitle">Insight Strategis 2026</span></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px">
+      <div class="ib ii"><div class="il">Tren Pasca Pandemi</div>Konsumen semakin sadar kesehatan. Cairan pembersih, herbal/jamu, dan sanitasi tumbuh konsisten dan tidak akan berbalik.</div>
+      <div class="ib is"><div class="il">Peluang E-Commerce</div>TikTok Shop dan Shopee Live membuka jalur distribusi baru tanpa modal besar untuk pabrik UMKM mana pun.</div>
+      <div class="ib iw"><div class="il">Kebijakan Pemerintah</div>Program ketahanan pangan dan pembangunan desa terus mendapat anggaran besar. Pakan ternak, pupuk, bahan bangunan makin favorable.</div>
+      <div class="ib id"><div class="il">Peringatan Keras</div>Jangan mulai dengan kapasitas penuh. Hampir semua kegagalan UMKM karena overinvestment sebelum ada pembeli tetap.</div>
+    </div>
+  </div>
+</div>
+<!-- BATA RINGAN PAGE -->
+<div class="page" id="page-bataringan" style="position:relative;z-index:1">
+  <div class="sec">
+    <div style="background:linear-gradient(135deg,rgba(14,165,233,.08),rgba(0,212,170,.06));border:1px solid rgba(14,165,233,.2);border-radius:16px;padding:1.75rem;margin-bottom:1.25rem">
+      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(0,212,170,.1);border:1px solid rgba(0,212,170,.25);border-radius:20px;padding:4px 14px;font-size:11px;color:var(--accent);font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-bottom:.875rem">Blueprint Lengkap · AAC Autoclaved Aerated Concrete</div>
+      <h2 style="font-size:clamp(1.4rem,3vw,2.2rem);font-weight:800;color:#fff;margin-bottom:.4rem">Pabrik Bata Ringan (Hebel/AAC)</h2>
+      <p style="color:var(--text2);max-width:680px;margin-bottom:1.25rem;font-size:14px">Panduan teknis lengkap: blueprint pabrik, alur kerja 8 tahap, daftar peralatan dengan harga terkini, estimasi investasi, simulasi operasional, dan strategi pasar Indonesia 2026.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:1.5rem">
+        <div><div class="sn" style="font-size:1.4rem">Rp2–5 M</div><div class="sl">Modal Investasi</div></div>
+        <div><div class="sn" style="font-size:1.4rem">200 m³</div><div class="sl">Kapasitas/hari</div></div>
+        <div><div class="sn" style="font-size:1.4rem">25–35%</div><div class="sl">Margin Kotor</div></div>
+        <div><div class="sn" style="font-size:1.4rem">18–24 bln</div><div class="sl">BEP Estimasi</div></div>
+        <div><div class="sn" style="font-size:1.4rem">15 org</div><div class="sl">Tenaga Kerja Awal</div></div>
+      </div>
+    </div>
+    <div class="btr">
+      <button class="btb active" data-brtab="blueprint">🏭 Blueprint Pabrik</button>
+      <button class="btb" data-brtab="alur">🔄 Alur Produksi</button>
+      <button class="btb" data-brtab="peralatan">⚙️ Peralatan &amp; Harga</button>
+      <button class="btb" data-brtab="biaya">💰 Estimasi Investasi</button>
+      <button class="btb" data-brtab="operasional">📊 Simulasi Keuangan</button>
+      <button class="btb" data-brtab="tips">🎯 Strategi &amp; Tips</button>
+    </div>
+
+    <!-- PANEL A -->
+    <div class="bp active" id="br-panel-blueprint">
+      <div class="sh"><span class="snum">A</span><span class="stitle">Tata Letak Pabrik (Floor Plan)</span></div>
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:1.25rem;margin-bottom:1.25rem;overflow-x:auto">
+        <div style="font-size:11px;color:var(--text3);margin-bottom:.875rem;text-transform:uppercase;letter-spacing:.06em">Denah Pabrik Bata Ringan · Kapasitas 100–200 m³/hari · Lahan ±3.000 m²</div>
+        <svg viewBox="0 0 900 540" xmlns="http://www.w3.org/2000/svg" style="width:100%;min-width:700px;max-width:900px;display:block">
+          <defs><marker id="ar1" markerWidth="7" markerHeight="7" refX="5" refY="2.5" orient="auto"><path d="M0,0 L0,5 L7,2.5 z" fill="#00d4aa"/></marker></defs>
+          <rect x="10" y="10" width="878" height="520" rx="6" fill="none" stroke="#1e3a5f" stroke-width="1.5" stroke-dasharray="6,4"/>
+          <text x="449" y="27" text-anchor="middle" font-size="11" fill="#4a5d6e" font-family="monospace">BATAS LAHAN ± 3.000 m²</text>
+          <rect x="20" y="42" width="158" height="162" rx="6" fill="#0a1929" stroke="#0ea5e9" stroke-width="1.5"/>
+          <text x="99" y="63" text-anchor="middle" font-size="9" fill="#7dd3fc" font-weight="bold">ZONE 1</text>
+          <text x="99" y="78" text-anchor="middle" font-size="11" fill="#e8f0fe">Gudang Bahan Baku</text>
+          <text x="99" y="100" text-anchor="middle" font-size="9" fill="#4a5d6e">Pasir Silika · Semen</text>
+          <text x="99" y="113" text-anchor="middle" font-size="9" fill="#4a5d6e">Kapur · Gypsum</text>
+          <text x="99" y="126" text-anchor="middle" font-size="9" fill="#4a5d6e">Aluminium Powder</text>
+          <rect x="30" y="138" width="138" height="56" rx="4" fill="#0e2a45" stroke="#1e3a5f"/>
+          <text x="99" y="160" text-anchor="middle" font-size="9" fill="#60a5fa">⚖ Timbangan Digital</text>
+          <text x="99" y="175" text-anchor="middle" font-size="8" fill="#4a5d6e">4 unit · Rp4–12 jt · ±50g</text>
+          <rect x="198" y="42" width="180" height="162" rx="6" fill="#061a06" stroke="#00d4aa" stroke-width="1.5"/>
+          <text x="288" y="63" text-anchor="middle" font-size="9" fill="#6ee7b7" font-weight="bold">ZONE 2</text>
+          <text x="288" y="78" text-anchor="middle" font-size="11" fill="#e8f0fe">Penggilingan &amp; Mixing</text>
+          <rect x="207" y="88" width="74" height="56" rx="4" fill="#0a1f0a" stroke="#00d4aa40"/>
+          <text x="244" y="109" text-anchor="middle" font-size="9" fill="#00d4aa">⚙ Ball Mill</text>
+          <text x="244" y="123" text-anchor="middle" font-size="8" fill="#4a5d6e">Rp180–350 jt · 1–3t/jam</text>
+          <rect x="292" y="88" width="76" height="56" rx="4" fill="#0a1f0a" stroke="#00d4aa40"/>
+          <text x="330" y="109" text-anchor="middle" font-size="9" fill="#00d4aa">🔄 Pan Mixer</text>
+          <text x="330" y="123" text-anchor="middle" font-size="8" fill="#4a5d6e">Rp95–220 jt · 1–3m³</text>
+          <rect x="207" y="153" width="161" height="41" rx="4" fill="#0a1f0a" stroke="#1a3320"/>
+          <text x="288" y="177" text-anchor="middle" font-size="9" fill="#6ee7b7">💧 Water Treatment · Rp25–75 jt</text>
+          <rect x="398" y="42" width="218" height="162" rx="6" fill="#1a100a" stroke="#f59e0b" stroke-width="1.5"/>
+          <text x="507" y="63" text-anchor="middle" font-size="9" fill="#fcd34d" font-weight="bold">ZONE 3</text>
+          <text x="507" y="78" text-anchor="middle" font-size="11" fill="#e8f0fe">Penuangan &amp; Fermentasi</text>
+          <rect x="407" y="88" width="200" height="56" rx="4" fill="#100e05" stroke="#f59e0b30"/>
+          <text x="507" y="109" text-anchor="middle" font-size="9" fill="#fcd34d">📐 Cetakan Baja 20 set</text>
+          <text x="507" y="123" text-anchor="middle" font-size="8" fill="#4a5d6e">Rp25–55 jt/set · 30–40 m³/batch</text>
+          <rect x="407" y="153" width="200" height="41" rx="4" fill="#100e05" stroke="#f59e0b20"/>
+          <text x="507" y="177" text-anchor="middle" font-size="9" fill="#fcd34d">🌡 Fermentasi 38–45°C · RH &gt;80%</text>
+          <rect x="636" y="42" width="152" height="162" rx="6" fill="#0a0a1a" stroke="#8b5cf6" stroke-width="1.5"/>
+          <text x="712" y="63" text-anchor="middle" font-size="9" fill="#c4b5fd" font-weight="bold">ZONE 4</text>
+          <text x="712" y="78" text-anchor="middle" font-size="11" fill="#e8f0fe">Wire Cutting</text>
+          <rect x="646" y="88" width="132" height="56" rx="4" fill="#0a0918" stroke="#8b5cf640"/>
+          <text x="712" y="109" text-anchor="middle" font-size="9" fill="#c4b5fd">🔪 Mesin Potong Kawat</text>
+          <text x="712" y="123" text-anchor="middle" font-size="8" fill="#4a5d6e">Rp120–280 jt · ±1mm</text>
+          <rect x="646" y="153" width="132" height="41" rx="4" fill="#0a0918" stroke="#3730a320"/>
+          <text x="712" y="177" text-anchor="middle" font-size="9" fill="#a78bfa">🛤 Trolley Rail · Rp80–200 jt</text>
+          <rect x="20" y="224" width="348" height="178" rx="6" fill="#1a0505" stroke="#ef4444" stroke-width="2"/>
+          <text x="194" y="246" text-anchor="middle" font-size="9" fill="#fca5a5" font-weight="bold">ZONE 5 — PROSES KRITIS</text>
+          <text x="194" y="262" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">AUTOCLAVE CHAMBER</text>
+          <rect x="32" y="272" width="144" height="56" rx="28" fill="#2d0808" stroke="#ef4444" stroke-width="1.5"/>
+          <text x="104" y="294" text-anchor="middle" font-size="9" fill="#fca5a5">Autoclave #1 Ø1.5m×15m</text>
+          <text x="104" y="308" text-anchor="middle" font-size="8" fill="#4a5d6e">Vol 30 m³ · Rp800 jt–1.2 M</text>
+          <rect x="192" y="272" width="162" height="56" rx="28" fill="#2d0808" stroke="#ef4444" stroke-width="1.5"/>
+          <text x="273" y="294" text-anchor="middle" font-size="9" fill="#fca5a5">Autoclave #2 Ø2.0m×20m</text>
+          <text x="273" y="308" text-anchor="middle" font-size="8" fill="#4a5d6e">Vol 60 m³ · Rp1.5–2.5 M</text>
+          <text x="194" y="348" text-anchor="middle" font-size="8" fill="#f87171">175–185°C · 8–12 bar · 8–12 jam/siklus</text>
+          <text x="194" y="362" text-anchor="middle" font-size="8" fill="#ef444480">⚠ Wajib sertifikasi K3 DEPNAKER RI</text>
+          <text x="194" y="390" text-anchor="middle" font-size="8" fill="#4a5d6e">Pilih vendor bersertifikasi dgn layanan purna jual lokal</text>
+          <rect x="388" y="224" width="150" height="178" rx="6" fill="#120a00" stroke="#f97316" stroke-width="1.5"/>
+          <text x="463" y="246" text-anchor="middle" font-size="9" fill="#fed7aa" font-weight="bold">ZONE 6</text>
+          <text x="463" y="262" text-anchor="middle" font-size="11" fill="#e8f0fe">Boiler Room</text>
+          <rect x="398" y="272" width="130" height="74" rx="6" fill="#1a0f00" stroke="#f9731640"/>
+          <text x="463" y="293" text-anchor="middle" font-size="9" fill="#fed7aa">🔥 Boiler Biomassa</text>
+          <text x="463" y="307" text-anchor="middle" font-size="8" fill="#4a5d6e">2–8 ton uap/jam · 13–16 bar</text>
+          <text x="463" y="320" text-anchor="middle" font-size="8" fill="#4a5d6e">Rp350–900 jt</text>
+          <text x="463" y="360" text-anchor="middle" font-size="9" fill="#fb923c">Biomassa: Sekam padi</text>
+          <text x="463" y="374" text-anchor="middle" font-size="8" fill="#4a5d6e">cangkang sawit / batu bara</text>
+          <rect x="558" y="224" width="230" height="178" rx="6" fill="#050c18" stroke="#38bdf8" stroke-width="1.5"/>
+          <text x="673" y="246" text-anchor="middle" font-size="9" fill="#7dd3fc" font-weight="bold">ZONE 7</text>
+          <text x="673" y="262" text-anchor="middle" font-size="11" fill="#e8f0fe">QC + Gudang Produk Jadi</text>
+          <rect x="568" y="272" width="98" height="52" rx="4" fill="#050c18" stroke="#38bdf820"/>
+          <text x="617" y="293" text-anchor="middle" font-size="9" fill="#7dd3fc">🔬 Lab QC</text>
+          <text x="617" y="307" text-anchor="middle" font-size="8" fill="#4a5d6e">Kuat tekan · Density</text>
+          <rect x="676" y="272" width="102" height="52" rx="4" fill="#050c18" stroke="#38bdf820"/>
+          <text x="727" y="293" text-anchor="middle" font-size="9" fill="#7dd3fc">📦 Pallet Wrap</text>
+          <text x="727" y="307" text-anchor="middle" font-size="8" fill="#4a5d6e">Shrink wrap machine</text>
+          <rect x="568" y="333" width="210" height="58" rx="4" fill="#050c18" stroke="#1e3a5f"/>
+          <text x="673" y="354" text-anchor="middle" font-size="9" fill="#7dd3fc">🏗 Gudang Produk Jadi (min. 600 m²)</text>
+          <text x="673" y="368" text-anchor="middle" font-size="8" fill="#4a5d6e">Forklift 2–3 ton · stok 500–800 m³</text>
+          <rect x="20" y="422" width="348" height="88" rx="6" fill="#060e06" stroke="#10b981" stroke-width="1"/>
+          <text x="194" y="443" text-anchor="middle" font-size="9" fill="#6ee7b7" font-weight="bold">ZONE 8 — UTILITAS</text>
+          <text x="88" y="462" text-anchor="middle" font-size="8" fill="#94a3b8">⚡ Genset 250 kVA · Rp165–400 jt</text>
+          <text x="194" y="462" text-anchor="middle" font-size="8" fill="#94a3b8">💧 Water Tank 50 m³</text>
+          <text x="310" y="462" text-anchor="middle" font-size="8" fill="#94a3b8">🔧 Maintenance Room</text>
+          <text x="194" y="500" text-anchor="middle" font-size="8" fill="#4a5d6e">Panel MCC 150–300 kW (Rp45–120 jt) · Kompresor (Rp18–45 jt)</text>
+          <rect x="388" y="422" width="400" height="88" rx="6" fill="#080614" stroke="#6366f1" stroke-width="1"/>
+          <text x="588" y="443" text-anchor="middle" font-size="9" fill="#a5b4fc" font-weight="bold">ZONE 9 — OFFICE &amp; AKSES</text>
+          <text x="468" y="462" text-anchor="middle" font-size="8" fill="#94a3b8">🏢 Kantor + Meeting</text>
+          <text x="588" y="462" text-anchor="middle" font-size="8" fill="#94a3b8">🚗 Parkir + Loading Dock</text>
+          <text x="718" y="462" text-anchor="middle" font-size="8" fill="#94a3b8">🚿 Toilet + Mushola</text>
+          <text x="588" y="492" text-anchor="middle" font-size="8" fill="#4a5d6e">Lebar akses jalan truk min. 6 m · 2 jalur untuk efisiensi bongkar muat</text>
+          <line x1="178" y1="123" x2="196" y2="123" stroke="#00d4aa" stroke-width="1.5" marker-end="url(#ar1)"/>
+          <line x1="378" y1="123" x2="396" y2="123" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#ar1)"/>
+          <line x1="616" y1="123" x2="634" y2="123" stroke="#8b5cf6" stroke-width="1.5" marker-end="url(#ar1)"/>
+          <line x1="507" y1="204" x2="507" y2="222" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#ar1)"/>
+          <line x1="712" y1="204" x2="680" y2="248" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#ar1)"/>
+        </svg>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px">
+        <div class="ic"><h4 style="color:var(--accent2);margin-bottom:.75rem;font-size:14px">📐 Kebutuhan Lahan</h4>
+          <div class="row"><span class="rk">Luas total minimum</span><span class="rv">2.500–4.000 m²</span></div>
+          <div class="row"><span class="rk">Area produksi</span><span class="rv">1.000–1.500 m²</span></div>
+          <div class="row"><span class="rk">Gudang bahan baku</span><span class="rv">300–500 m²</span></div>
+          <div class="row"><span class="rk">Gudang produk jadi</span><span class="rv">500–800 m²</span></div>
+          <div class="row"><span class="rk">Area boiler/utilitas</span><span class="rv">200–300 m²</span></div>
+          <div class="row"><span class="rk">Office + akses</span><span class="rv">200–400 m²</span></div>
+          <div class="row"><span class="rk">Tinggi atap produksi</span><span class="rv">Min. 6–8 meter</span></div>
+        </div>
+        <div class="ic"><h4 style="color:var(--accent);margin-bottom:.75rem;font-size:14px">⚡ Kebutuhan Utilitas</h4>
+          <div class="row"><span class="rk">Daya listrik total</span><span class="rv">150–300 kW</span></div>
+          <div class="row"><span class="rk">Air proses/hari</span><span class="rv">20–50 m³/hari</span></div>
+          <div class="row"><span class="rk">Bahan bakar boiler</span><span class="rv">2–5 ton sekam/hari</span></div>
+          <div class="row"><span class="rk">Tekanan udara</span><span class="rv">8–10 bar</span></div>
+          <div class="row"><span class="rk">Backup genset</span><span class="rv">150–250 kVA</span></div>
+          <div class="row"><span class="rk">Akses jalan masuk</span><span class="rv">Min. 6 m lebar</span></div>
+          <div class="row"><span class="rk">Loading dock</span><span class="rv">2–4 bay truk</span></div>
+        </div>
+        <div class="ic"><h4 style="color:var(--accent3);margin-bottom:.75rem;font-size:14px">👥 Struktur Tenaga Kerja</h4>
+          <div class="row"><span class="rk">Manager produksi</span><span class="rv">1 orang</span></div>
+          <div class="row"><span class="rk">Operator produksi</span><span class="rv">4–6 orang</span></div>
+          <div class="row"><span class="rk">Operator autoclave</span><span class="rv">2 org (bersertifikat)</span></div>
+          <div class="row"><span class="rk">Teknisi mesin</span><span class="rv">1–2 orang</span></div>
+          <div class="row"><span class="rk">QC lab</span><span class="rv">1–2 orang</span></div>
+          <div class="row"><span class="rk">Gudang + loading</span><span class="rv">2–3 orang</span></div>
+          <div class="row"><span class="rk">Admin + sales</span><span class="rv">2–3 orang</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL B -->
+    <div class="bp" id="br-panel-alur">
+      <div class="sh"><span class="snum">B</span><span class="stitle">Alur Produksi 8 Tahap</span></div>
+      <p style="color:var(--text2);font-size:13px;margin-bottom:1.25rem">Klik setiap tahap untuk detail proses, spesifikasi teknis, dan poin kritis.</p>
+      <div id="br-steps" style="max-width:800px;display:flex;flex-direction:column;gap:0"></div>
+    </div>
+
+    <!-- PANEL C -->
+    <div class="bp" id="br-panel-peralatan">
+      <div class="sh"><span class="snum">C</span><span class="stitle">Daftar 15 Peralatan &amp; Harga 2026</span></div>
+      <p style="color:var(--text2);font-size:13px;margin-bottom:1rem">Harga baru = CIF Jakarta/Surabaya. Harga bekas = estimasi pasar lokal. Negosiasi dan minta demo sebelum beli.</p>
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:1rem">
+        <div class="to"><table><thead><tr>
+          <th>#</th><th>Nama Peralatan</th><th>Fungsi Utama</th><th>Spesifikasi</th>
+          <th>Harga Baru</th><th>Harga Bekas</th><th>Asal</th><th>Prioritas</th>
+        </tr></thead><tbody id="br-eq-body"></tbody></table></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px">
+        <div class="ib id" style="font-size:12px"><div class="il">Autoclave — Beli Cermat</div>Beli dari vendor bersertifikasi K3 dengan purna jual lokal. Jangan tergiur harga murah tanpa sertifikasi resmi.</div>
+        <div class="ib iw" style="font-size:12px"><div class="il">Strategi Beli Mesin</div>Mulai dengan 1 autoclave kecil (Ø1.5m×15m). Tambah unit ke-2 setelah cashflow stabil di bulan ke-18.</div>
+        <div class="ib is" style="font-size:12px"><div class="il">Boiler Biomassa vs Gas</div>Biomassa hemat 60–70% dibanding gas. Cocok untuk pabrik dekat sentra pertanian atau penggilingan padi.</div>
+        <div class="ib ii" style="font-size:12px"><div class="il">Beli Bekas atau Baru?</div>Ball mill, mixer, trolley: aman beli bekas. Autoclave dan boiler: sangat disarankan beli baru demi keselamatan.</div>
+      </div>
+    </div>
+
+    <!-- PANEL D -->
+    <div class="bp" id="br-panel-biaya">
+      <div class="sh"><span class="snum">D</span><span class="stitle">Estimasi Total Investasi</span></div>
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:1.25rem">
+        <div class="to"><table><thead><tr>
+          <th>Komponen Biaya</th><th>Detail</th><th>Minimum</th><th>Maksimum</th>
+        </tr></thead><tbody id="br-biaya-body"></tbody></table></div>
+      </div>
+      <div class="g2">
+        <div style="background:rgba(0,212,170,.05);border:1px solid rgba(0,212,170,.2);border-radius:12px;padding:1.25rem">
+          <div style="font-size:11px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.5rem">Skenario Konservatif (Rp3–3.5 M)</div>
+          <ul style="font-size:12px;color:var(--text2);list-style:none;display:flex;flex-direction:column;gap:5px">
+            <li>✓ 1 autoclave kecil Ø1.5m × 15m</li><li>✓ 1 boiler biomassa 2 ton uap/jam</li>
+            <li>✓ 10 set cetakan baja</li><li>✓ Kapasitas: 60–80 m³/hari</li>
+            <li style="color:var(--accent);font-weight:600">✓ BEP estimasi: 20–24 bulan</li>
+          </ul>
+        </div>
+        <div style="background:rgba(245,158,11,.05);border:1px solid rgba(245,158,11,.2);border-radius:12px;padding:1.25rem">
+          <div style="font-size:11px;font-weight:700;color:var(--accent3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.5rem">Skenario Optimal (Rp4.5–5 M)</div>
+          <ul style="font-size:12px;color:var(--text2);list-style:none;display:flex;flex-direction:column;gap:5px">
+            <li>✓ 1 autoclave mid Ø2.0m × 20m</li><li>✓ 1 boiler biomassa 4 ton uap/jam</li>
+            <li>✓ 18–20 set cetakan baja</li><li>✓ Kapasitas: 150–200 m³/hari</li>
+            <li style="color:var(--accent3);font-weight:600">✓ BEP estimasi: 18–22 bulan</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL E -->
+    <div class="bp" id="br-panel-operasional">
+      <div class="sh"><span class="snum">E</span><span class="stitle">Simulasi Keuangan Operasional</span></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-bottom:1.25rem">
+        <div class="mc"><div class="mv" style="font-size:1.3rem">Rp650–850</div><div class="ml">Harga jual/m³</div><div class="ms">Segmen menengah</div></div>
+        <div class="mc"><div class="mv" style="font-size:1.3rem">Rp350–500</div><div class="ml">HPP per m³</div><div class="ms">Energi + TK included</div></div>
+        <div class="mc"><div class="mv" style="font-size:1.3rem">30–40%</div><div class="ml">Margin kotor</div><div class="ms">Per m³ produksi</div></div>
+        <div class="mc"><div class="mv" style="font-size:1.3rem">100–200 m³</div><div class="ml">Produksi/hari</div><div class="ms">Mid scale target</div></div>
+      </div>
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:1.25rem">
+        <div style="padding:.875rem 1.25rem;border-bottom:1px solid var(--border);font-family:'Syne',sans-serif;font-size:13px;font-weight:600;color:var(--text)">Proyeksi Cashflow Bulanan — Kapasitas 150 m³/hari, 22 hari kerja</div>
+        <div class="to"><table><thead><tr>
+          <th>Komponen</th><th>Bln 1–3 (Ramp Up)</th><th>Bln 4–8</th><th>Bln 9–18</th><th>Stabil (Bln 19+)</th>
+        </tr></thead><tbody>
+          <tr><td>Volume/bulan</td><td>600–900 m³</td><td>1.200–1.800 m³</td><td>2.400–2.800 m³</td><td>3.000–3.300 m³</td></tr>
+          <tr><td style="color:#60a5fa;font-weight:600">Omzet (@ Rp750/m³)</td><td style="color:#60a5fa">Rp450–675 jt</td><td style="color:#60a5fa">Rp900 jt–1.35 M</td><td style="color:#60a5fa">Rp1.8–2.1 M</td><td style="color:#60a5fa">Rp2.25–2.48 M</td></tr>
+          <tr><td>Bahan baku</td><td>Rp240–380 jt</td><td>Rp480–760 jt</td><td>Rp960 jt–1.1 M</td><td>Rp1.2–1.32 M</td></tr>
+          <tr><td>Energi (listrik + boiler)</td><td>Rp45–65 jt</td><td>Rp75–100 jt</td><td>Rp110–130 jt</td><td>Rp120–140 jt</td></tr>
+          <tr><td>Tenaga kerja (15 org)</td><td>Rp45–55 jt</td><td>Rp45–55 jt</td><td>Rp55–70 jt</td><td>Rp60–80 jt</td></tr>
+          <tr><td>Overhead</td><td>Rp25–35 jt</td><td>Rp30–40 jt</td><td>Rp35–45 jt</td><td>Rp40–50 jt</td></tr>
+          <tr style="background:rgba(0,212,170,.04)"><td style="color:#fff;font-weight:700">LABA BERSIH / BULAN</td><td style="color:#00d4aa;font-weight:700">Rp95–140 jt</td><td style="color:#00d4aa;font-weight:700">Rp270–395 jt</td><td style="color:#00d4aa;font-weight:700">Rp640–735 jt</td><td style="color:#00d4aa;font-weight:700">Rp830–890 jt</td></tr>
+        </tbody></table></div>
+      </div>
+      <div class="g2">
+        <div class="ic"><h4 style="color:var(--accent);margin-bottom:.75rem;font-size:14px">📊 Struktur HPP per m³</h4>
+          <div class="row"><span class="rk">Pasir silika</span><span class="rv">Rp80–100</span></div>
+          <div class="row"><span class="rk">Semen portland</span><span class="rv">Rp120–160</span></div>
+          <div class="row"><span class="rk">Kapur + gypsum</span><span class="rv">Rp30–50</span></div>
+          <div class="row"><span class="rk">Aluminium powder</span><span class="rv">Rp15–25</span></div>
+          <div class="row"><span class="rk">Energi listrik + boiler</span><span class="rv">Rp50–75</span></div>
+          <div class="row"><span class="rk">Tenaga kerja langsung</span><span class="rv">Rp25–40</span></div>
+          <div class="row"><span class="rk">Overhead + depresiasi</span><span class="rv">Rp30–50</span></div>
+          <div class="row"><span class="rk" style="color:var(--text);font-weight:600">Total HPP</span><span class="rv" style="color:var(--accent);font-size:15px">Rp350–500/m³</span></div>
+        </div>
+        <div class="ic"><h4 style="color:var(--accent3);margin-bottom:.75rem;font-size:14px">💰 Harga Jual per Segmen</h4>
+          <div class="row"><span class="rk">Kontraktor besar</span><span class="rv" style="color:var(--green)">Rp600–700/m³</span></div>
+          <div class="row"><span class="rk">Developer perumahan</span><span class="rv" style="color:var(--green)">Rp650–750/m³</span></div>
+          <div class="row"><span class="rk">Toko bangunan (grosir)</span><span class="rv" style="color:var(--green)">Rp700–800/m³</span></div>
+          <div class="row"><span class="rk">Toko bangunan (eceran)</span><span class="rv" style="color:var(--green)">Rp800–950/m³</span></div>
+          <div class="row"><span class="rk">Proyek pemerintah</span><span class="rv" style="color:var(--green)">Rp700–850/m³</span></div>
+          <div class="row"><span class="rk">Ekspor via broker</span><span class="rv" style="color:var(--accent)">USD 45–65/m³</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL F -->
+    <div class="bp" id="br-panel-tips">
+      <div class="sh"><span class="snum">F</span><span class="stitle">Strategi, Tips &amp; Peringatan</span></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;margin-bottom:1.5rem">
+        <div class="ib is"><div class="il">✅ Strategi Masuk Pasar</div><ul style="list-style:none;display:flex;flex-direction:column;gap:5px;font-size:12px"><li>→ Bangun relasi 3–5 kontraktor lokal sejak awal produksi</li><li>→ Berikan sample gratis 5–10 m³ untuk uji coba pertama</li><li>→ Daftar sebagai vendor di LPSE pengadaan pemerintah</li><li>→ Fokus radius 100 km untuk efisiensi biaya angkut</li><li>→ Tampilkan sertifikat SNI dan laporan uji lab di semua presentasi</li></ul></div>
+        <div class="ib ii"><div class="il">📋 Perizinan Wajib</div><ul style="list-style:none;display:flex;flex-direction:column;gap:5px;font-size:12px"><li>→ NIB (OSS) — Nomor Induk Berusaha</li><li>→ Izin Gangguan (HO) dari pemda setempat</li><li>→ Izin bejana tekan (autoclave) dari DEPNAKER</li><li>→ AMDAL atau UKL/UPL untuk pabrik &gt;500 m²</li><li>→ SNI AAC 03-0349 — wajib untuk proyek skala besar</li></ul></div>
+        <div class="ib id"><div class="il">⚠ Risiko Fatal</div><ul style="list-style:none;display:flex;flex-direction:column;gap:5px;font-size:12px"><li>🔴 Autoclave tanpa sertifikasi K3 — berbahaya dan ilegal</li><li>🔴 Formula tidak konsisten — klaim kontraktor bisa meruinasi</li><li>🔴 Overkapasitas sebelum pasar siap — cashflow hancur</li><li>🔴 Tidak ada genset backup — pemadaman = batch autoclave rusak</li><li>🔴 Lokasi tanpa akses truk — logistik membunuh margin</li></ul></div>
+        <div class="ib iw"><div class="il">🏆 Keunggulan vs Bata Merah</div><ul style="list-style:none;display:flex;flex-direction:column;gap:5px;font-size:12px"><li>→ 3–4x lebih ringan → struktur &amp; angkut lebih murah</li><li>→ Isolasi panas &amp; suara lebih baik</li><li>→ Permukaan halus → hemat plester 30–40%</li><li>→ Dimensi presisi → mortar hemat, instalasi lebih cepat</li><li>→ Tahan api lebih baik — syarat bangunan &gt;4 lantai</li></ul></div>
+        <div class="ib ii"><div class="il">🎯 Target Pasar 2026</div><ul style="list-style:none;display:flex;flex-direction:column;gap:5px;font-size:12px"><li>→ Developer perumahan subsidi &amp; KPR (volume terbesar)</li><li>→ Kontraktor PUPR proyek infrastruktur daerah</li><li>→ Ruko, gudang, dan fasilitas komersial</li><li>→ Sekolah, puskesmas, kantor pemerintah</li><li>→ Pasar IKN dan kota penyangga Kalimantan</li><li>→ Ekspor: Malaysia, Timor Leste, PNG</li></ul></div>
+        <div class="ib is"><div class="il">📈 Roadmap Ekspansi 3 Tahun</div><ul style="list-style:none;display:flex;flex-direction:column;gap:5px;font-size:12px"><li><b>Tahun 1:</b> Operasional stabil, BEP awal, sertifikasi SNI</li><li><b>Tahun 2:</b> Tambah autoclave ke-2, kapasitas 2x lipat</li><li><b>Tahun 3:</b> Jalur distribusi luar pulau atau ekspor</li><li>→ Diversifikasi: panel dinding, roster, paving AAC</li><li>→ Pertimbangkan lisensi pabrik di kota lain</li></ul></div>
+      </div>
+      <div class="sh"><span class="snum">F2</span><span class="stitle">Formula Campuran Standar AAC</span></div>
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:1rem">
+        <div class="to"><table><thead><tr>
+          <th>Bahan</th><th>% Berat Kering</th><th>Per 1 m³ Produk</th><th>Fungsi dalam Formula</th><th>Harga Satuan</th>
+        </tr></thead><tbody>
+          <tr><td style="color:var(--text);font-weight:500">Pasir Silika (SiO₂ &gt;90%)</td><td style="color:#60a5fa;font-weight:600">65–72%</td><td>200–240 kg</td><td style="font-size:12px;color:var(--text2)">Agregat utama, pembentuk kekuatan</td><td style="color:var(--green)">Rp150–250/kg</td></tr>
+          <tr><td style="color:var(--text);font-weight:500">Semen Portland OPC 42.5</td><td style="color:#60a5fa;font-weight:600">16–22%</td><td>50–70 kg</td><td style="font-size:12px;color:var(--text2)">Pengikat hydraulic, kekuatan awal</td><td style="color:var(--green)">Rp1.100–1.400/kg</td></tr>
+          <tr><td style="color:var(--text);font-weight:500">Kapur Tohor (CaO &gt;90%)</td><td style="color:#60a5fa;font-weight:600">4–7%</td><td>12–22 kg</td><td style="font-size:12px;color:var(--text2)">Aktivator reaksi hidrothermal tobermorite</td><td style="color:var(--green)">Rp600–900/kg</td></tr>
+          <tr><td style="color:var(--text);font-weight:500">Gypsum (CaSO₄·2H₂O)</td><td style="color:#60a5fa;font-weight:600">2–4%</td><td>6–13 kg</td><td style="font-size:12px;color:var(--text2)">Atur waktu setting, cegah flash set</td><td style="color:var(--green)">Rp800–1.200/kg</td></tr>
+          <tr><td style="color:var(--text);font-weight:500">Aluminium Powder</td><td style="color:#f87171;font-weight:600">0.06–0.10%</td><td>0.18–0.32 kg</td><td style="font-size:12px;color:var(--text2)">Foaming agent — hasilkan pori-pori udara</td><td style="color:var(--green)">Rp35.000–55.000/kg</td></tr>
+          <tr><td style="color:var(--text);font-weight:500">Air (W/C 0.45–0.55)</td><td style="color:#60a5fa;font-weight:600">45–55% berat kering</td><td>140–180 liter</td><td style="font-size:12px;color:var(--text2)">Media reaksi kimia, workability slurry</td><td style="color:var(--green)">Rp5–20/liter</td></tr>
+        </tbody></table></div>
+      </div>
+      <div class="ib iw" style="font-size:12px"><div class="il">Catatan Formula Penting</div>Formula di atas adalah starting point standar. Setiap pabrik harus menyesuaikan berdasarkan kualitas pasir lokal, merek semen, dan kondisi iklim setempat. Lakukan trial 10–20 batch sebelum produksi penuh. Catat setiap variasi dan hasil uji lab untuk membangun formula optimal pabrik Anda.</div>
+    </div>
+  </div>
+</div><!-- end bataringan -->
+
+<footer class="footer" style="position:relative;z-index:1">
+  <p>ManufakturID 2026 · Panduan Konsultan Industrial &amp; Business Strategist Indonesia</p>
+  <p>Data berdasarkan riset pasar dan kondisi ekonomi Indonesia 2025–2026</p>
+</footer>
+<script>
+// ===== DATA =====
+const categories=[
+  {id:'Food',name:'Food Manufacturing',icon:'🌾',desc:'Bumbu instant, kerupuk, tahu/tempe, mie kering, kecap & saus, jamu',score:8.2,modal:'Rp1.2–3 M',margin:'35–55%',bep:'12–18 bln',color:'#00d4aa'},
+  {id:'Frozen',name:'Frozen Food',icon:'🧊',desc:'Bakso, sosis, nugget, dimsum, tahu sutra, es batu kristal',score:7.9,modal:'Rp1.5–4 M',margin:'30–45%',bep:'14–20 bln',color:'#0ea5e9'},
+  {id:'Agri',name:'Agriculture Supporting',icon:'🌿',desc:'Pakan ternak, pupuk organik, bibit & media tanam, briket biomassa',score:8.3,modal:'Rp1–3.5 M',margin:'30–50%',bep:'10–16 bln',color:'#10b981'},
+  {id:'Pack',name:'Packaging',icon:'📦',desc:'Kardus/box, plastik sachet, botol HDPE/PET, label & stiker',score:7.2,modal:'Rp2–5 M',margin:'20–32%',bep:'18–28 bln',color:'#8b5cf6'},
+  {id:'Build',name:'Building Material',icon:'🧱',desc:'Batako, paving block, bata ringan, genteng beton, cat tembok',score:7.6,modal:'Rp1.5–4 M',margin:'25–45%',bep:'12–22 bln',color:'#f97316'},
+  {id:'Consumer',name:'Consumer Goods',icon:'🧴',desc:'Deterjen, sabun mandi/cuci, cairan pembersih, shampo, tissue',score:7.4,modal:'Rp1.5–4 M',margin:'25–45%',bep:'14–24 bln',color:'#eab308'},
+  {id:'Chem',name:'Chemical / Light Industrial',icon:'⚗️',desc:'Cat tembok, lem/adhesive, thinner, hand sanitizer, pengharum',score:7.0,modal:'Rp1.5–5 M',margin:'25–55%',bep:'12–26 bln',color:'#ec4899'},
+  {id:'Text',name:'Textile / Simple Garment',icon:'🧵',desc:'Seragam sekolah/kerja, handuk & kain lap, tas karung PP woven',score:6.5,modal:'Rp1.5–5 M',margin:'20–35%',bep:'18–30 bln',color:'#14b8a6'},
+  {id:'House',name:'Household Product',icon:'🏠',desc:'Lilin & krayon, sapu & keset, perabot plastik, bantal, bambu olahan',score:7.3,modal:'Rp1–4.5 M',margin:'30–55%',bep:'10–22 bln',color:'#a78bfa'},
+  {id:'Ind',name:'Industrial Supporting',icon:'⚙️',desc:'Sekrup/baut/mur, gasket & seal, selang plastik, kawat, pipa PVC',score:7.5,modal:'Rp2–5 M',margin:'22–45%',bep:'18–28 bln',color:'#fb923c'},
+];
+
+const tableData=[
+  {no:1,name:'Pabrik Bumbu Dapur Olahan',cat:'Food',prod:'Bumbu instant, rempah bubuk',modal:'Rp1.5–2.5 M',risiko:'Rendah',serap:'Sangat Besar',margin:'40–55%',repeat:'Sangat Tinggi',tk:'5–10 org',bep:'12–15 bln',score:8.7},
+  {no:2,name:'Pabrik Kerupuk / Snack Tradisional',cat:'Food',prod:'Kerupuk udang, kerupuk bawang',modal:'Rp1–2 M',risiko:'Rendah',serap:'Besar',margin:'35–50%',repeat:'Tinggi',tk:'5–8 org',bep:'12–18 bln',score:8.2},
+  {no:3,name:'Pabrik Tahu & Tempe Skala Mid',cat:'Food',prod:'Tahu putih, tempe bulat/potong',modal:'Rp1–2.5 M',risiko:'Rendah',serap:'Sangat Besar',margin:'30–40%',repeat:'Sangat Tinggi',tk:'4–8 org',bep:'10–14 bln',score:8.5},
+  {no:4,name:'Pabrik Mie Kering / Bihun',cat:'Food',prod:'Mie kering, bihun, kwetiau',modal:'Rp2–4 M',risiko:'Rendah',serap:'Besar',margin:'30–45%',repeat:'Tinggi',tk:'6–12 org',bep:'14–20 bln',score:7.9},
+  {no:5,name:'Pabrik Kecap & Saus',cat:'Food',prod:'Kecap manis, saus tomat/cabai',modal:'Rp2–4 M',risiko:'Rendah',serap:'Sangat Besar',margin:'40–55%',repeat:'Sangat Tinggi',tk:'6–12 org',bep:'14–18 bln',score:8.3},
+  {no:6,name:'Pabrik Minuman Herbal / Jamu',cat:'Food',prod:'Jamu sachet, minuman herbal botol',modal:'Rp1.5–3 M',risiko:'Rendah',serap:'Besar',margin:'40–55%',repeat:'Tinggi',tk:'4–8 org',bep:'12–16 bln',score:8.2},
+  {no:7,name:'Pabrik Tepung Singkong / Mocaf',cat:'Food',prod:'Mocaf, tepung singkong modified',modal:'Rp1.5–3 M',risiko:'Rendah',serap:'Besar',margin:'30–40%',repeat:'Tinggi',tk:'4–8 org',bep:'12–16 bln',score:7.8},
+  {no:8,name:'Pabrik Bakso & Sosis',cat:'Frozen',prod:'Bakso sapi/ayam, sosis',modal:'Rp2–4 M',risiko:'Rendah',serap:'Sangat Besar',margin:'30–40%',repeat:'Sangat Tinggi',tk:'6–12 org',bep:'14–18 bln',score:8.5},
+  {no:9,name:'Pabrik Nugget & Dimsum',cat:'Frozen',prod:'Nugget ayam, dimsum, siomay',modal:'Rp2–4.5 M',risiko:'Rendah',serap:'Besar',margin:'30–45%',repeat:'Tinggi',tk:'6–10 org',bep:'16–20 bln',score:8.0},
+  {no:10,name:'Pabrik Tempe Frozen / Processed',cat:'Frozen',prod:'Tempe bumbu, tempe crispy frozen',modal:'Rp1.5–3 M',risiko:'Rendah',serap:'Besar',margin:'35–45%',repeat:'Tinggi',tk:'4–8 org',bep:'12–16 bln',score:7.8},
+  {no:11,name:'Pabrik Es Batu Balok / Kristal',cat:'Frozen',prod:'Es batu balok, es kristal, es serut',modal:'Rp1.5–3.5 M',risiko:'Rendah',serap:'Besar',margin:'40–55%',repeat:'Sangat Tinggi',tk:'2–5 org',bep:'12–16 bln',score:8.1},
+  {no:12,name:'Pabrik Tahu Sutra / Silken Tofu',cat:'Frozen',prod:'Tahu sutra, tahu pong, tahu isi frozen',modal:'Rp1.5–3 M',risiko:'Rendah',serap:'Besar',margin:'30–40%',repeat:'Tinggi',tk:'4–8 org',bep:'12–16 bln',score:7.7},
+  {no:13,name:'Pabrik Pakan Ternak (Ayam/Ikan)',cat:'Agri',prod:'Pakan ayam, pakan ikan, pakan babi',modal:'Rp1.5–3.5 M',risiko:'Rendah',serap:'Sangat Besar',margin:'30–40%',repeat:'Sangat Tinggi',tk:'3–8 org',bep:'12–16 bln',score:8.8},
+  {no:14,name:'Pabrik Pupuk Organik',cat:'Agri',prod:'Pupuk kompos, granul, biochar',modal:'Rp1–2.5 M',risiko:'Rendah',serap:'Besar',margin:'35–50%',repeat:'Tinggi',tk:'3–6 org',bep:'10–14 bln',score:8.4},
+  {no:15,name:'Pabrik Pakan Unggas Lokal',cat:'Agri',prod:'Konsentrat pakan, premix vitamin',modal:'Rp1–2.5 M',risiko:'Rendah',serap:'Besar',margin:'28–38%',repeat:'Tinggi',tk:'3–6 org',bep:'12–16 bln',score:8.2},
+  {no:16,name:'Pengolahan Hasil Pertanian (RMU)',cat:'Agri',prod:'Beras kemasan, tepung lokal',modal:'Rp2–4 M',risiko:'Rendah',serap:'Sangat Besar',margin:'15–25%',repeat:'Sangat Tinggi',tk:'4–10 org',bep:'14–20 bln',score:7.5},
+  {no:17,name:'Pabrik Briket Biomassa',cat:'Agri',prod:'Briket tempurung, briket sekam',modal:'Rp1–2.5 M',risiko:'Rendah',serap:'Sedang',margin:'35–50%',repeat:'Sedang',tk:'3–6 org',bep:'12–16 bln',score:7.6},
+  {no:18,name:'Pabrik Bibit & Media Tanam',cat:'Agri',prod:'Media tanam cocopeat, bibit sayur',modal:'Rp1–2 M',risiko:'Rendah',serap:'Besar',margin:'40–55%',repeat:'Tinggi',tk:'2–5 org',bep:'10–14 bln',score:7.7},
+  {no:19,name:'Pabrik Kardus / Box Kemasan',cat:'Pack',prod:'Karton box, kemasan produk',modal:'Rp2.5–5 M',risiko:'Sedang',serap:'Sangat Besar',margin:'20–28%',repeat:'Tinggi',tk:'6–15 org',bep:'18–24 bln',score:7.6},
+  {no:20,name:'Percetakan Label & Stiker',cat:'Pack',prod:'Label produk, stiker kemasan',modal:'Rp1.5–3.5 M',risiko:'Rendah',serap:'Besar',margin:'30–45%',repeat:'Tinggi',tk:'3–6 org',bep:'12–16 bln',score:7.8},
+  {no:21,name:'Pabrik Plastik Sachet / Pouch',cat:'Pack',prod:'Standing pouch, sachet, kantong zip',modal:'Rp3–5 M',risiko:'Sedang',serap:'Besar',margin:'22–32%',repeat:'Tinggi',tk:'6–12 org',bep:'20–28 bln',score:7.0},
+  {no:22,name:'Pabrik Botol Plastik HDPE/PET',cat:'Pack',prod:'Botol air minum, botol produk RT',modal:'Rp3–5 M',risiko:'Sedang',serap:'Besar',margin:'20–30%',repeat:'Tinggi',tk:'6–12 org',bep:'20–26 bln',score:7.0},
+  {no:23,name:'Pabrik Batako & Paving Block',cat:'Build',prod:'Batako, paving block, kanstin',modal:'Rp1–2.5 M',risiko:'Rendah',serap:'Sangat Besar',margin:'30–45%',repeat:'Tinggi',tk:'4–8 org',bep:'12–18 bln',score:8.3},
+  {no:24,name:'Pabrik Hollow Block & Roster',cat:'Build',prod:'Hollow block, roster beton',modal:'Rp1.5–3 M',risiko:'Rendah',serap:'Besar',margin:'30–40%',repeat:'Tinggi',tk:'4–8 org',bep:'14–18 bln',score:7.8},
+  {no:25,name:'Pabrik Bata Ringan (Hebel/AAC)',cat:'Build',prod:'Bata AAC/hebel, panel dinding',modal:'Rp3–5 M',risiko:'Sedang',serap:'Besar',margin:'25–35%',repeat:'Sedang',tk:'6–15 org',bep:'18–24 bln',score:7.5},
+  {no:26,name:'Pabrik Cat Tembok',cat:'Build',prod:'Cat tembok interior/eksterior',modal:'Rp2–4 M',risiko:'Sedang',serap:'Sangat Besar',margin:'28–40%',repeat:'Tinggi',tk:'5–10 org',bep:'16–20 bln',score:7.7},
+  {no:27,name:'Pabrik Genteng Beton / Metal',cat:'Build',prod:'Genteng beton press, genteng metal',modal:'Rp2–4 M',risiko:'Sedang',serap:'Besar',margin:'28–38%',repeat:'Sedang',tk:'5–10 org',bep:'16–22 bln',score:7.4},
+  {no:28,name:'Pabrik Deterjen Bubuk / Cair',cat:'Consumer',prod:'Deterjen cuci, sabun cuci piring',modal:'Rp1.5–3.5 M',risiko:'Rendah',serap:'Sangat Besar',margin:'30–45%',repeat:'Sangat Tinggi',tk:'4–8 org',bep:'14–18 bln',score:8.2},
+  {no:29,name:'Pabrik Sabun Mandi / Cuci',cat:'Consumer',prod:'Sabun batang, sabun cair, body wash',modal:'Rp1.5–3 M',risiko:'Rendah',serap:'Sangat Besar',margin:'30–45%',repeat:'Sangat Tinggi',tk:'4–8 org',bep:'14–18 bln',score:8.0},
+  {no:30,name:'Pabrik Cairan Pembersih Lantai',cat:'Consumer',prod:'Pembersih lantai, karbol, disinfektan',modal:'Rp1–2.5 M',risiko:'Rendah',serap:'Sangat Besar',margin:'35–50%',repeat:'Sangat Tinggi',tk:'3–6 org',bep:'12–16 bln',score:8.3},
+  {no:31,name:'Pabrik Shampo & Kondisioner',cat:'Consumer',prod:'Shampo, kondisioner, minyak rambut',modal:'Rp2–4 M',risiko:'Sedang',serap:'Besar',margin:'30–45%',repeat:'Tinggi',tk:'5–10 org',bep:'16–22 bln',score:7.2},
+  {no:32,name:'Pabrik Tissue & Kertas Sanitasi',cat:'Consumer',prod:'Tissue makan, tissue toilet, serbet',modal:'Rp2.5–5 M',risiko:'Sedang',serap:'Sangat Besar',margin:'25–35%',repeat:'Sangat Tinggi',tk:'6–12 org',bep:'18–24 bln',score:7.6},
+  {no:33,name:'Pabrik Lem / Adhesive',cat:'Chem',prod:'Lem kayu, lem putih, lem fox',modal:'Rp1.5–3 M',risiko:'Sedang',serap:'Besar',margin:'30–40%',repeat:'Tinggi',tk:'4–8 org',bep:'14–18 bln',score:7.5},
+  {no:34,name:'Pabrik Thinner & Solvent',cat:'Chem',prod:'Thinner A, B, C, alkohol industri',modal:'Rp1.5–3 M',risiko:'Sedang',serap:'Besar',margin:'28–38%',repeat:'Tinggi',tk:'3–6 org',bep:'14–20 bln',score:7.0},
+  {no:35,name:'Pabrik Hand Sanitizer & Disinfektan',cat:'Chem',prod:'Hand sanitizer, disinfektan spray',modal:'Rp1–2.5 M',risiko:'Rendah',serap:'Besar',margin:'40–55%',repeat:'Sedang',tk:'3–5 org',bep:'12–16 bln',score:7.2},
+  {no:36,name:'Pabrik Pengharum Ruangan',cat:'Chem',prod:'Pewangi spray, gel parfum, lilin aromaterapi',modal:'Rp1–2.5 M',risiko:'Rendah',serap:'Besar',margin:'40–55%',repeat:'Tinggi',tk:'3–5 org',bep:'10–14 bln',score:7.8},
+  {no:37,name:'Pabrik Seragam Sekolah / Kerja',cat:'Text',prod:'Seragam SD/SMP/SMA, seragam kantor',modal:'Rp1.5–4 M',risiko:'Sedang',serap:'Besar',margin:'25–35%',repeat:'Sedang',tk:'6–15 org',bep:'18–24 bln',score:6.8},
+  {no:38,name:'Pabrik Handuk & Kain Lap',cat:'Text',prod:'Handuk mandi, lap dapur, kain industri',modal:'Rp2–4 M',risiko:'Sedang',serap:'Sedang',margin:'22–32%',repeat:'Sedang',tk:'8–15 org',bep:'20–28 bln',score:6.4},
+  {no:39,name:'Pabrik Tas Karung / Anyaman PP',cat:'Text',prod:'Karung beras, tas PP woven, tote bag',modal:'Rp2–4 M',risiko:'Sedang',serap:'Besar',margin:'25–35%',repeat:'Tinggi',tk:'6–12 org',bep:'18–24 bln',score:6.7},
+  {no:40,name:'Pabrik Lilin & Krayon',cat:'House',prod:'Lilin tiang, lilin hias, krayon',modal:'Rp1–2 M',risiko:'Rendah',serap:'Besar',margin:'35–50%',repeat:'Tinggi',tk:'3–6 org',bep:'10–14 bln',score:7.8},
+  {no:41,name:'Pabrik Sapu & Produk Kebersihan',cat:'House',prod:'Sapu ijuk, keset, pel, sikat',modal:'Rp1–2.5 M',risiko:'Rendah',serap:'Besar',margin:'35–50%',repeat:'Tinggi',tk:'4–8 org',bep:'12–16 bln',score:7.6},
+  {no:42,name:'Pabrik Produk Bambu Olahan',cat:'House',prod:'Tusuk sate, sumpit, peralatan dapur bambu',modal:'Rp1–2 M',risiko:'Rendah',serap:'Besar',margin:'40–55%',repeat:'Tinggi',tk:'3–8 org',bep:'10–14 bln',score:7.9},
+  {no:43,name:'Pabrik Perabot Plastik Rumahan',cat:'House',prod:'Ember, baskom, gayung, wadah',modal:'Rp2–4.5 M',risiko:'Sedang',serap:'Sangat Besar',margin:'28–40%',repeat:'Tinggi',tk:'5–10 org',bep:'16–22 bln',score:7.3},
+  {no:44,name:'Pabrik Bantal & Guling',cat:'House',prod:'Bantal dakron, guling, bed cover',modal:'Rp1.5–3 M',risiko:'Rendah',serap:'Besar',margin:'30–45%',repeat:'Sedang',tk:'4–8 org',bep:'14–18 bln',score:7.4},
+  {no:45,name:'Pabrik Rak & Furniture Kayu Sederhana',cat:'House',prod:'Rak buku, meja belajar, furniture KD',modal:'Rp1.5–4 M',risiko:'Rendah',serap:'Besar',margin:'30–45%',repeat:'Sedang',tk:'5–10 org',bep:'14–20 bln',score:7.5},
+  {no:46,name:'Pabrik Sekrup / Baut / Mur',cat:'Ind',prod:'Sekrup kayu, mur baut standar',modal:'Rp3–5 M',risiko:'Sedang',serap:'Besar',margin:'25–38%',repeat:'Tinggi',tk:'6–12 org',bep:'20–26 bln',score:7.2},
+  {no:47,name:'Pabrik Gasket & Seal Industri',cat:'Ind',prod:'Gasket karet, seal silikon, O-ring',modal:'Rp2–4 M',risiko:'Sedang',serap:'Sedang',margin:'30–45%',repeat:'Tinggi',tk:'5–10 org',bep:'18–24 bln',score:7.4},
+  {no:48,name:'Pabrik Selang Plastik / Karet',cat:'Ind',prod:'Selang air, selang gas, selang industri',modal:'Rp2–4 M',risiko:'Sedang',serap:'Besar',margin:'28–38%',repeat:'Tinggi',tk:'5–10 org',bep:'18–24 bln',score:7.5},
+  {no:49,name:'Pabrik Kawat & Paku',cat:'Ind',prod:'Kawat beton, paku, kawat duri',modal:'Rp3–5 M',risiko:'Sedang',serap:'Besar',margin:'20–30%',repeat:'Tinggi',tk:'5–10 org',bep:'20–28 bln',score:7.3},
+  {no:50,name:'Pabrik Pipa PVC Skala Mid',cat:'Ind',prod:'Pipa PVC, fitting pipa',modal:'Rp3–5 M',risiko:'Sedang',serap:'Sangat Besar',margin:'22–32%',repeat:'Tinggi',tk:'6–12 org',bep:'20–26 bln',score:7.6},
+];
+
+const top10=[
+  {rank:1,name:'Pakan Ternak (Ayam / Ikan)',cat:'Agriculture Supporting',score:8.8,modal:'Rp1.5–3.5 M',bep:'12–16 bln',omzet:'Rp80–150 jt/bln',laba:'Rp18–35 jt/bln',mesin:'Mesin pelet, mixer, penggiling dedak — Rp400–900 jt',tk:'3–8 orang',dist:'Toko pertanian, koperasi peternak, sales ke kandang, agen desa',alasan:'Permintaan peternak terus tumbuh seiring meningkatnya konsumsi protein hewani. Bahan baku (dedak, jagung, bekatul) melimpah. Peternak adalah pembeli repeat yang sangat loyal.',fatal:'Jangan terima pesanan tanpa uang muka. Waspadai fluktuasi harga jagung impor yang bisa tekan margin 10–15%.',strategi:'Mulai dari 1 daerah sentra ternak. Bangun kepercayaan dengan kualitas konsisten, beri kredit mikro ke peternak kecil untuk loyalitas.',sim:[{p:'Bln 1–3',o:'Rp20–40 jt',h:'Rp13–26 jt',l:'Rp7–15 jt'},{p:'Bln 4–6',o:'Rp50–80 jt',h:'Rp32–52 jt',l:'Rp18–30 jt'},{p:'Bln 7–12',o:'Rp80–150 jt',h:'Rp52–97 jt',l:'Rp28–55 jt'},{p:'Stabil',o:'Rp120–200 jt',h:'Rp78–130 jt',l:'Rp42–70 jt'}]},
+  {rank:2,name:'Bumbu Dapur Olahan',cat:'Food Manufacturing',score:8.7,modal:'Rp1.5–2.5 M',bep:'12–15 bln',omzet:'Rp60–120 jt/bln',laba:'Rp22–50 jt/bln',mesin:'Grinder industri, sealer, oven pengering — Rp300–700 jt',tk:'5–10 orang',dist:'Pasar tradisional, warung, minimarket, reseller online, HORECA',alasan:'Bumbu adalah kebutuhan harian yang tidak tergantikan dari RT hingga HORECA. Ibu rumah tangga modern makin beralih ke bumbu instant berkualitas.',fatal:'Konsistensi rasa adalah segalanya. Jangan pernah ganti komposisi tanpa uji pasar matang terlebih dahulu.',strategi:'Buat bumbu signature 1 daerah (rendang Padang, opor Jawa). Kuasai pasar lokal dulu, lalu ekspansi regional dengan model reseller.',sim:[{p:'Bln 1–3',o:'Rp15–30 jt',h:'Rp7–14 jt',l:'Rp8–16 jt'},{p:'Bln 4–6',o:'Rp35–60 jt',h:'Rp17–29 jt',l:'Rp18–31 jt'},{p:'Bln 7–12',o:'Rp60–120 jt',h:'Rp29–58 jt',l:'Rp31–62 jt'},{p:'Stabil',o:'Rp100–200 jt',h:'Rp48–96 jt',l:'Rp52–104 jt'}]},
+  {rank:3,name:'Tahu & Tempe Skala Mid',cat:'Food Manufacturing',score:8.5,modal:'Rp1–2.5 M',bep:'10–14 bln',omzet:'Rp50–100 jt/bln',laba:'Rp15–30 jt/bln',mesin:'Mesin giling, boiler kecil, cetakan press — Rp250–600 jt',tk:'4–8 orang',dist:'Langsung ke pasar tradisional, warung, katering, kantin sekolah',alasan:'Tahu dan tempe adalah lauk protein murah paling dicari di Indonesia. Permintaan harian konstan tanpa musim sepi. Proses sederhana dikuasai dalam 2–4 minggu.',fatal:'Higienitas sangat krusial. Satu kasus keracunan bisa menghancurkan reputasi selamanya.',strategi:'Fokus pada konsistensi kualitas dan ketepatan waktu pengiriman. Bangun kontrak mingguan dengan warung/katering untuk stabilitas cashflow.',sim:[{p:'Bln 1–3',o:'Rp20–35 jt',h:'Rp14–24 jt',l:'Rp6–11 jt'},{p:'Bln 4–6',o:'Rp40–65 jt',h:'Rp28–45 jt',l:'Rp12–20 jt'},{p:'Bln 7–12',o:'Rp55–100 jt',h:'Rp38–69 jt',l:'Rp17–31 jt'},{p:'Stabil',o:'Rp80–140 jt',h:'Rp55–97 jt',l:'Rp25–43 jt'}]},
+  {rank:4,name:'Bakso & Sosis',cat:'Frozen Food Manufacturing',score:8.5,modal:'Rp2–4 M',bep:'14–18 bln',omzet:'Rp80–160 jt/bln',laba:'Rp22–50 jt/bln',mesin:'Meat grinder, mixer, mesin cetak bakso, cold storage — Rp600 jt–1.5 M',tk:'6–12 orang',dist:'Agen distributor kuliner, grosir, supermarket, marketplace frozen',alasan:'Bakso adalah industri Rp50 triliun/tahun. Warung bakso, mie ayam, PKL adalah pembeli loyal yang tidak bisa berhenti membeli setiap minggu.',fatal:'Cold chain tidak boleh putus. Daging harus terjamin halal, segar, dan tersertifikasi.',strategi:'Mulai dari segmen warung bakso kecil-menengah. Bangun jaringan sales keliling 2x kunjungan seminggu.',sim:[{p:'Bln 1–3',o:'Rp25–45 jt',h:'Rp17–31 jt',l:'Rp8–14 jt'},{p:'Bln 4–6',o:'Rp50–90 jt',h:'Rp34–62 jt',l:'Rp16–28 jt'},{p:'Bln 7–12',o:'Rp80–160 jt',h:'Rp55–110 jt',l:'Rp25–50 jt'},{p:'Stabil',o:'Rp130–250 jt',h:'Rp90–172 jt',l:'Rp40–78 jt'}]},
+  {rank:5,name:'Pupuk Organik',cat:'Agriculture Supporting',score:8.4,modal:'Rp1–2.5 M',bep:'10–14 bln',omzet:'Rp50–100 jt/bln',laba:'Rp18–40 jt/bln',mesin:'Mesin granulator, ayakan, mixer, bagger — Rp200–600 jt',tk:'3–6 orang',dist:'Toko pertanian, koperasi tani, dinas pertanian, penjualan langsung',alasan:'Program pemerintah dorong pertanian organik. Bahan baku (kotoran ternak, sampah organik) hampir gratis di daerah. Margin sangat tinggi untuk input biaya rendah.',fatal:'Pastikan kadar hara terstandarisasi. Tanpa SNI sulit masuk jaringan toko resmi.',strategi:'Kerjasama dengan dinas pertanian dan BPP lokal. Jadilah supplier tetap koperasi tani dengan kontrak tahunan.',sim:[{p:'Bln 1–3',o:'Rp15–25 jt',h:'Rp9–15 jt',l:'Rp6–10 jt'},{p:'Bln 4–6',o:'Rp30–55 jt',h:'Rp18–33 jt',l:'Rp12–22 jt'},{p:'Bln 7–12',o:'Rp50–100 jt',h:'Rp30–60 jt',l:'Rp20–40 jt'},{p:'Stabil',o:'Rp80–140 jt',h:'Rp48–84 jt',l:'Rp32–56 jt'}]},
+  {rank:6,name:'Cairan Pembersih & Deterjen',cat:'Consumer Goods',score:8.3,modal:'Rp1.5–3.5 M',bep:'12–16 bln',omzet:'Rp60–120 jt/bln',laba:'Rp20–50 jt/bln',mesin:'Tangki mixing, homogenizer, mesin fill & seal — Rp300–800 jt',tk:'4–8 orang',dist:'Agen FMCG, grosir, toko kelontong, tender institusi, marketplace',alasan:'Kebutuhan bulanan yang tidak pernah turun. Pasar B2B (laundry, hotel, sekolah) memberikan volume besar dengan pembelian terjadwal.',fatal:'Formulasi tidak stabil bisa rusak atau berubah warna. Jaga pH dan viskositas konsisten tiap batch.',strategi:'Masuk dulu ke segmen B2B (laundry, hotel bintang 2-3) untuk cashflow stabil. Brand retail dibangun menyusul.',sim:[{p:'Bln 1–3',o:'Rp15–30 jt',h:'Rp8–17 jt',l:'Rp7–13 jt'},{p:'Bln 4–6',o:'Rp35–60 jt',h:'Rp19–33 jt',l:'Rp16–27 jt'},{p:'Bln 7–12',o:'Rp60–120 jt',h:'Rp33–66 jt',l:'Rp27–54 jt'},{p:'Stabil',o:'Rp100–180 jt',h:'Rp55–99 jt',l:'Rp45–81 jt'}]},
+  {rank:7,name:'Batako & Paving Block',cat:'Building Material',score:8.3,modal:'Rp1–2.5 M',bep:'12–18 bln',omzet:'Rp60–120 jt/bln',laba:'Rp18–45 jt/bln',mesin:'Mesin press batako manual/hidrolik, molen — Rp150–500 jt',tk:'4–8 orang',dist:'Toko bangunan, sales ke kontraktor dan tukang, proyek pemerintah desa',alasan:'Konstruksi Indonesia terus tumbuh terutama di kota tier 2-3. Batako adalah material paling banyak dipakai untuk rumah rakyat. Modal kecil relatif terhadap omzet.',fatal:'Kualitas campuran semen tidak konsisten membuat produk rapuh dan reputasi hancur cepat.',strategi:'Kuasai area 30 km radius dari pabrik. Toko bangunan adalah jalur utama — beri komisi kompetitif dan selalu bayar tepat waktu.',sim:[{p:'Bln 1–3',o:'Rp20–40 jt',h:'Rp13–27 jt',l:'Rp7–13 jt'},{p:'Bln 4–6',o:'Rp45–80 jt',h:'Rp30–53 jt',l:'Rp15–27 jt'},{p:'Bln 7–12',o:'Rp65–120 jt',h:'Rp43–79 jt',l:'Rp22–41 jt'},{p:'Stabil',o:'Rp100–180 jt',h:'Rp66–119 jt',l:'Rp34–61 jt'}]},
+  {rank:8,name:'Minuman Herbal / Jamu',cat:'Food Manufacturing',score:8.2,modal:'Rp1.5–3 M',bep:'12–16 bln',omzet:'Rp60–120 jt/bln',laba:'Rp22–55 jt/bln',mesin:'Grinder, dryer, mixer, mesin press sachet — Rp300–700 jt',tk:'4–8 orang',dist:'Apotek, minimarket, marketplace online, reseller, pasar tradisional',alasan:'Tren hidup sehat pasca pandemi mendorong konsumsi jamu dan herbal. Bahan baku lokal (jahe, kunyit, temulawak) sangat murah. Margin tinggi dengan branding tepat.',fatal:'Regulasi BPOM wajib dipenuhi sejak awal. Klaim kesehatan tanpa izin bisa kena sanksi berat.',strategi:'Daftarkan produk ke BPOM sejak hari pertama. Bangun channel reseller online karena produk herbal sangat viral di medsos.',sim:[{p:'Bln 1–3',o:'Rp10–20 jt',h:'Rp5–10 jt',l:'Rp5–10 jt'},{p:'Bln 4–6',o:'Rp25–50 jt',h:'Rp12–24 jt',l:'Rp13–26 jt'},{p:'Bln 7–12',o:'Rp50–100 jt',h:'Rp24–48 jt',l:'Rp26–52 jt'},{p:'Stabil',o:'Rp80–180 jt',h:'Rp38–86 jt',l:'Rp42–94 jt'}]},
+  {rank:9,name:'Es Batu Kristal',cat:'Frozen Food Manufacturing',score:8.1,modal:'Rp1.5–3.5 M',bep:'12–16 bln',omzet:'Rp50–100 jt/bln',laba:'Rp20–45 jt/bln',mesin:'Mesin pembuat es kristal, cold storage, kendaraan — Rp500 jt–1.2 M',tk:'2–5 orang',dist:'Langsung ke warung, resto, hotel, industri perikanan, minuman',alasan:'Es batu adalah utilitas kuliner yang tidak bisa digantikan. Permintaan tumbuh seiring HORECA berkembang. Operasional simpel dengan tenaga kerja minimal.',fatal:'Listrik adalah biaya terbesar dan risiko terbesar. Pemadaman = kerugian langsung yang tidak bisa dipulihkan.',strategi:'Fokus kontrak dengan 20–30 pelanggan tetap dalam radius 15 km. Tambah pelanggan baru secara bertahap.',sim:[{p:'Bln 1–3',o:'Rp15–25 jt',h:'Rp8–14 jt',l:'Rp7–11 jt'},{p:'Bln 4–6',o:'Rp30–55 jt',h:'Rp16–30 jt',l:'Rp14–25 jt'},{p:'Bln 7–12',o:'Rp50–100 jt',h:'Rp27–55 jt',l:'Rp23–45 jt'},{p:'Stabil',o:'Rp80–140 jt',h:'Rp43–75 jt',l:'Rp37–65 jt'}]},
+  {rank:10,name:'Produk Bambu Olahan',cat:'Household Product',score:7.9,modal:'Rp1–2 M',bep:'10–14 bln',omzet:'Rp40–80 jt/bln',laba:'Rp16–35 jt/bln',mesin:'Mesin potong bambu, mesin belah, pengering, sharpener — Rp150–400 jt',tk:'3–8 orang',dist:'Distributor kuliner (tusuk sate), ekspor broker, pasar, e-commerce',alasan:'Bahan baku bambu sangat murah dan tersedia luas. Pasar domestik (tusuk sate, sumpit) sangat besar. Peluang ekspor ke Jepang, Korea, Eropa terbuka lebar.',fatal:'Kualitas pengawetan sangat penting. Produk berjamur di tengah distribusi merusak seluruh batch.',strategi:'Mulai dari produk paling mudah (tusuk sate) untuk cashflow cepat. Naik ke produk premium untuk peluang ekspor.',sim:[{p:'Bln 1–3',o:'Rp10–20 jt',h:'Rp5–10 jt',l:'Rp5–10 jt'},{p:'Bln 4–6',o:'Rp20–40 jt',h:'Rp10–20 jt',l:'Rp10–20 jt'},{p:'Bln 7–12',o:'Rp35–70 jt',h:'Rp17–34 jt',l:'Rp18–36 jt'},{p:'Stabil',o:'Rp60–120 jt',h:'Rp29–58 jt',l:'Rp31–62 jt'}]},
+];
+
+const rekData=[
+  {icon:'🛡️',cat:'Paling Aman',name:'Pakan Ternak',alasan:'Permintaan peternak tidak pernah berhenti, bahan baku lokal melimpah, proses sederhana, tidak ada musim sepi. Risiko paling kecil dari semua kategori.',tips:'Mulai dari 1 jenis pakan (ayam petelur atau broiler), kuasai 1 kecamatan dulu, baru ekspansi.'},
+  {icon:'⚡',cat:'Paling Cepat BEP',name:'Tahu/Tempe & Produk Bambu',alasan:'BEP 10–14 bulan dengan modal minimal. Tahu/tempe punya pasar harian langsung. Produk bambu (tusuk sate) langsung serap pasar kuliner.',tips:'Tahu/tempe: kontrak harian dengan pasar tradisional. Bambu: kontak distributor tusuk sate untuk resto dan katering.'},
+  {icon:'📈',cat:'Paling Scalable',name:'Bumbu Dapur Olahan',alasan:'Bumbu bisa difranchise-kan dengan mudah (lisensi resep + paket mesin). Bisa masuk minimarket, supermarket, e-commerce, dan ekspor ke diaspora.',tips:'Bangun 2–3 SKU andalan sebelum ekspansi. Trademark produk sejak dini untuk proteksi merek.'},
+  {icon:'🌱',cat:'Paling Cocok Pemula',name:'Batako & Paving Block',alasan:'Proses paling sederhana dari semua manufaktur. Bisa dipelajari dalam 1 minggu. Modal paling kecil. Pasar ada di mana-mana. Tanpa izin kompleks.',tips:'Beli mesin press batako bekas untuk tes pasar dulu. Upgrade ke mesin baru setelah mencapai BEP.'},
+  {icon:'🗺️',cat:'Paling Cocok Daerah',name:'Pakan Ternak + Pupuk Organik',alasan:'Kota tier 2-3 punya sentra peternakan/pertanian. Kompetitor besar tidak menjangkau peternak kecil. Gap pasar sangat besar di luar Jawa.',tips:'Riset sentra ternak dalam 50 km radius. Kerjasama dengan Dinas Peternakan dan Dinas Pertanian setempat.'},
+  {icon:'🤝',cat:'Paling Cocok Franchise',name:'Bumbu Dapur + Cairan Pembersih',alasan:'Produk bisa distandarisasi 100%. Mesin terjangkau dan mudah dilatih. Margin cukup untuk sistem royalti. Model hub-and-spoke sangat efisien.',tips:'Buat SOP produksi dan standar kualitas tertulis sebelum jual franchise. Mulai dari sistem distributor resmi dulu.'},
+  {icon:'🏭',cat:'Paling Cocok B2B',name:'Pakan Ternak + Deterjen Institusi',alasan:'Peternak dan institusi (hotel, laundry, sekolah) membeli jumlah besar secara rutin. Keputusan berdasarkan harga dan reliabilitas, bukan branding.',tips:'Fokus ke repeat order dengan sistem kontrak bulanan. Beri diskon 5–10% untuk pembayaran di muka.'},
+  {icon:'🏆',cat:'Peluang Brand Nasional',name:'Bumbu Dapur + Minuman Herbal',alasan:'Keduanya punya DNA brand kuat (kuliner lokal, warisan nenek moyang). Kisah heritage dan tradisional sangat resonan di medsos dan e-commerce Indonesia 2026.',tips:'Investasi pada desain kemasan profesional sejak awal. Brand premium bisa dijual 3x lebih mahal dengan bahan baku yang sama.'},
+];
+
+const brSteps=[
+  {no:'01',icon:'🪨',title:'Persiapan Bahan Baku',dur:'30–60 menit/batch',w:'#00d4aa',desc:'Pasir silika, semen portland, kapur/gypsum, aluminium powder, dan air disiapkan dan ditimbang sesuai formula. Rasio standar: pasir silika 70%, semen 20%, kapur 5%, gypsum 3%, aluminium 0.08%, air 45–55% dari total berat kering.',tips:['Pasir silika harus kering dan lolos saringan 0.5 mm','Semen tipe OPC 42.5 atau PPC, tidak boleh menggumpal','Aluminium powder disimpan terpisah, jauh dari api','Timbangan digital wajib, toleransi ±50 gram per batch']},
+  {no:'02',icon:'⚙️',title:'Penggilingan & Pencampuran',dur:'20–40 menit/batch',w:'#0ea5e9',desc:'Pasir silika digiling dengan ball mill hingga kehalusan 200–325 mesh. Semua bahan kering dicampur di mixer, lalu air ditambahkan bertahap. Aluminium powder dimasukkan terakhir sebagai foaming agent.',tips:['Kehalusan pasir sangat menentukan kualitas produk akhir','Urutan pencampuran: bahan kering dulu, baru air','Aluminium powder dilarutkan di air hangat sebelum dimasukkan','Waktu mixing 15–20 menit untuk homogenitas optimal']},
+  {no:'03',icon:'🧪',title:'Penuangan ke Cetakan (Casting)',dur:'15–30 menit/batch',w:'#f59e0b',desc:'Adonan cair dituang ke cetakan baja besar (4×0.6×0.6 m). Cetakan sudah dilapisi minyak release agent. Volume penuangan sekitar 60–70% dari kapasitas cetakan karena adonan akan mengembang.',tips:['Cetakan harus bersih dan berlevel sempurna','Minyak release agent dioleskan merata ke semua sisi','Isi cetakan 60–65% dari kapasitas','Jangan goyangkan cetakan setelah penuangan']},
+  {no:'04',icon:'🌡️',title:'Fermentasi & Pengembangan',dur:'4–6 jam',w:'#8b5cf6',desc:'Reaksi aluminium powder dengan kalsium hidroksida menghasilkan gas hidrogen — adonan mengembang seperti roti di ruangan 40–50°C. Setelah mengembang, adonan mulai mengeras menjadi "green body".',tips:['Suhu ruang fermentasi sangat kritis: 38–45°C ideal','Jangan ganggu cetakan selama proses pengembangan','Kelembaban ruangan dijaga >80% RH','Pengembangan sempurna = permukaan rata dan tidak retak']},
+  {no:'05',icon:'🔪',title:'Pemotongan (Wire Cutting)',dur:'30–60 menit',w:'#10b981',desc:'Green body yang sudah cukup keras dipotong dengan mesin wire cutting menggunakan kawat baja tipis. Pemotongan vertikal dan horizontal menghasilkan ukuran standar: 60×20×7.5 cm, 60×20×10 cm, atau custom.',tips:['Green body harus seperti tahu keras — cukup keras tapi masih bisa dipotong','Kawat potong harus tegang dan lurus sempurna','Pemotongan dilakukan 1–2 pass tanpa pengulangan','Sisa potongan (waste) bisa di-recycle ke batch berikutnya']},
+  {no:'06',icon:'♨️',title:'Autoclaving (Curing Uap Tekan)',dur:'8–12 jam',w:'#ef4444',desc:'Proses paling kritis. Bata dikukus pada suhu 175–185°C dengan tekanan 8–12 bar selama 8–10 jam. Proses ini memicu reaksi hidrothermal yang membentuk kristal tobermorite — mineral pemberi kekuatan tinggi.',tips:['Tekanan dan suhu harus dijaga konsisten selama 8–10 jam','Terdiri dari: pre-heating 2 jam, holding 6–8 jam, cooling 2 jam','Wajib ada pressure relief valve, manometer, dan safety interlock','Inspeksi reguler autoclave setiap 6 bulan oleh teknisi bersertifikat']},
+  {no:'07',icon:'📦',title:'Finishing & Quality Control',dur:'1–2 jam',w:'#f97316',desc:'Bata yang keluar dari autoclave didinginkan, diinspeksi, dan dipisahkan berdasarkan kualitas. QC: cek dimensi, density, kuat tekan, dan visual. Produk bagus disusun di pallet dan dibungkus shrink wrap.',tips:['Kuat tekan minimal SNI: 2.5–4 MPa untuk AAC kelas B/C','Density standar: 500–650 kg/m³','Toleransi dimensi: ±1 mm untuk semua sisi','Cacat visual (retak, lubang >5mm) masuk kategori afkir/recycle']},
+  {no:'08',icon:'🚛',title:'Penyimpanan & Distribusi',dur:'Ongoing',w:'#0ea5e9',desc:'Produk disimpan di gudang kering, disusun dengan forklift. Pengiriman menggunakan truk flatbed dengan ikatan aman. Bata ringan 1/3 lebih ringan dari bata merah sehingga biaya angkut lebih efisien.',tips:['Gudang minimal 400–600 m² untuk kapasitas 200 m³/hari','Susun bata max 3 lapis pallet untuk keamanan','Sediakan forklift atau hand pallet untuk efisiensi bongkar muat','Berikan garansi produk tertulis untuk meningkatkan kepercayaan kontraktor']},
+];
+
+const brEquip=[
+  {no:1,nama:'Ball Mill (Mesin Giling Pasir)',fungsi:'Menggiling pasir silika hingga 200–325 mesh. Kehalusan pasir langsung menentukan kualitas dan kekuatan bata.',spec:'1–3 ton/jam, 15–30 kW, tabung baja Ø600–900mm',baru:'Rp180–350 jt',bekas:'Rp80–160 jt',asal:'Lokal/China',prio:'Wajib'},
+  {no:2,nama:'Mixer Slurry (Pan Mixer)',fungsi:'Mencampur bahan baku menjadi slurry homogen. 15–20 menit per batch untuk hasil optimal.',spec:'1–3 m³/batch, 7.5–15 kW, material SS/besi cor',baru:'Rp95–220 jt',bekas:'Rp45–100 jt',asal:'Lokal/China',prio:'Wajib'},
+  {no:3,nama:'Cetakan Baja (Steel Mold)',fungsi:'Wadah penuangan adonan. 1 set = 1.5–2 m³/batch. Butuh 10–20 set untuk produksi optimal.',spec:'Plat 5–8 mm, ukuran 4.2×0.6×0.6 m, mild steel',baru:'Rp25–55 jt/set',bekas:'Rp12–28 jt/set',asal:'Lokal (fabrikasi)',prio:'Wajib'},
+  {no:4,nama:'Mesin Wire Cutting',fungsi:'Memotong green body menjadi dimensi standar. Kawat baja Ø0.8–1.2 mm.',spec:'Frame 4.2×0.6 m, presisi ±1 mm, 2.2–5.5 kW',baru:'Rp120–280 jt',bekas:'Rp55–130 jt',asal:'China/Lokal',prio:'Wajib'},
+  {no:5,nama:'Autoclave (Bejana Uap Tekan)',fungsi:'PROSES UTAMA. Kukus bata 175–185°C, 8–12 bar, 8–10 jam untuk membentuk kristal tobermorite.',spec:'Ø1.5–2.5 m, panjang 15–31 m, tekanan kerja 12–16 bar',baru:'Rp800 jt–2.5 M',bekas:'Rp400–1.2 M',asal:'China (sertifikasi K3)',prio:'Kritis'},
+  {no:6,nama:'Boiler (Ketel Uap)',fungsi:'Menghasilkan uap bertekanan untuk autoclave. Biomassa (sekam padi) jauh lebih hemat dibanding gas.',spec:'2–8 ton uap/jam, 13–16 bar, 1.5–6 MW thermal',baru:'Rp350–900 jt',bekas:'Rp180–450 jt',asal:'China/India',prio:'Kritis'},
+  {no:7,nama:'Trolley Rail System',fungsi:'Sistem rel dan troli untuk memindahkan cetakan dari mixing → fermentasi → wire cutting → autoclave.',spec:'Rel baja 30–50 kg/m, troli kapasitas 3–5 ton',baru:'Rp80–200 jt',bekas:'Rp35–90 jt',asal:'Lokal/China',prio:'Wajib'},
+  {no:8,nama:'Kompresor Udara',fungsi:'Mendukung pneumatik sistem, pembersihan cetakan, dan kontrol valve autoclave dan boiler.',spec:'7.5–15 kW, 1–3 m³/menit, 8–10 bar',baru:'Rp18–45 jt',bekas:'Rp8–22 jt',asal:'Lokal/China',prio:'Pendukung'},
+  {no:9,nama:'Timbangan Digital Industri',fungsi:'Penimbangan akurat bahan baku. Toleransi ±50 gram wajib untuk konsistensi formula.',spec:'500–2000 kg kapasitas, resolusi 100–500 gram, IP65',baru:'Rp4–12 jt/unit',bekas:'Rp2–6 jt/unit',asal:'Lokal/China',prio:'Wajib'},
+  {no:10,nama:'Forklift (2–3 ton)',fungsi:'Memindahkan pallet bata ke gudang dan ke truk. Mengurangi tenaga manusia dan kerusakan produk.',spec:'Kapasitas 2–3 ton, tinggi angkat 3–4.5 m, diesel/electric',baru:'Rp185–380 jt',bekas:'Rp75–180 jt',asal:'Lokal/China/Jepang',prio:'Sangat Dianjurkan'},
+  {no:11,nama:'Water Treatment System',fungsi:'Mengolah air proses agar bebas mineral berlebih yang merusak formula bata.',spec:'5–20 m³/hari, filter pasir + karbon aktif + softener',baru:'Rp25–75 jt',bekas:'Rp12–35 jt',asal:'Lokal',prio:'Dianjurkan'},
+  {no:12,nama:'Mesin Shrink Wrap / Pallet',fungsi:'Membungkus bata di pallet dengan plastik stretch wrap untuk proteksi distribusi.',spec:'Manual atau semi-otomatis, film LLDPE 20–30 mikron',baru:'Rp8–35 jt',bekas:'Rp3–15 jt',asal:'Lokal/China',prio:'Dianjurkan'},
+  {no:13,nama:'Genset Backup (150–250 kVA)',fungsi:'Cadangan listrik kritis. Pemadaman saat autoclave running = produk rusak puluhan juta.',spec:'150–250 kVA, silent type, solar, ATS otomatis',baru:'Rp165–400 jt',bekas:'Rp80–200 jt',asal:'Lokal/China',prio:'Sangat Dianjurkan'},
+  {no:14,nama:'Alat Uji Kuat Tekan',fungsi:'QC lab untuk memastikan produk memenuhi SNI. Wajib untuk segmen kontraktor dan developer besar.',spec:'200–500 kN kapasitas, presisi ±1%, digital display',baru:'Rp35–95 jt',bekas:'Rp15–45 jt',asal:'China/Eropa',prio:'Dianjurkan'},
+  {no:15,nama:'Panel Listrik & Instalasi',fungsi:'Distribusi daya untuk semua mesin. Total pabrik 150–300 kW. Wajib MCB dan safety interlock.',spec:'Panel MCC 150–300 kW, kabel sesuai load, grounding',baru:'Rp45–120 jt',bekas:'-',asal:'Lokal (kontraktor)',prio:'Wajib'},
+];
+
+const brBiaya=[
+  {kat:'Lahan & Bangunan Pabrik',det:'Sewa/beli lahan min 2.000 m², gedung produksi + gudang + office',min:400,max:900},
+  {kat:'Ball Mill + Mixer Slurry',det:'Mesin giling pasir dan pencampur bahan baku',min:275,max:570},
+  {kat:'Cetakan Baja (10–20 set)',det:'Satu set cetakan = 1 batch; lebih banyak set = output lebih besar',min:250,max:700},
+  {kat:'Wire Cutting Machine',det:'1 unit cukup untuk kapasitas 100–200 m³/hari',min:120,max:280},
+  {kat:'Autoclave (1–2 unit)',det:'Investasi terbesar. Mulai 1 unit, tambah ke-2 setelah cashflow stabil',min:800,max:2500},
+  {kat:'Boiler Biomassa/Batubara',det:'Biomassa lebih hemat operasional; gas lebih bersih',min:350,max:900},
+  {kat:'Trolley & Rail System',det:'Jalur rel dari area mixing ke autoclave ke gudang',min:80,max:200},
+  {kat:'Forklift + Kompresor + Genset',det:'Utilitas wajib untuk operasional harian yang aman dan efisien',min:280,max:650},
+  {kat:'Instalasi Listrik & Panel MCC',det:'Termasuk pemasangan, komisioning, dan grounding',min:45,max:120},
+  {kat:'Modal Kerja 3 Bulan',det:'Bahan baku, gaji karyawan, utilitas, biaya operasional awal',min:200,max:500},
+];
+
+// ===== RENDER CATEGORIES =====
+const catGrid=document.getElementById('catGrid');
+categories.forEach(c=>{
+  const d=document.createElement('div');
+  d.className='cc';
+  d.innerHTML=`<div class="cb" style="background:${c.color}"></div>
+    <div class="ci">${c.icon}</div>
+    <div class="cn">${c.name}</div>
+    <div class="cd">${c.desc}</div>
+    <div class="cm">
+      <span>Modal: <span class="cmv">${c.modal}</span></span>
+      <span>Margin: <span class="cmv">${c.margin}</span></span>
+      <span>BEP: <span class="cmv">${c.bep}</span></span>
+    </div>
+    <div class="sr">
+      <div class="sbo"><div class="sbi" style="width:${c.score/10*100}%;background:${c.color}"></div></div>
+      <span class="stx" style="color:${c.color}">${c.score}/10</span>
+    </div>`;
+  d.addEventListener('click',()=>{showPage('tabel');setFilter(c.id);});
+  catGrid.appendChild(d);
+});
+
+// ===== TABLE =====
+let curFilter='all';
+function renderTable(data){
+  const tb=document.getElementById('tableBody');
+  if(!data.length){tb.innerHTML='<tr><td colspan="12" style="text-align:center;padding:2rem;color:var(--text3)">Tidak ada data ditemukan</td></tr>';return;}
+  tb.innerHTML=data.map(d=>`<tr>
+    <td style="color:var(--text3);font-size:12px">${d.no}</td>
+    <td style="white-space:normal;min-width:175px;font-weight:500">${d.name}</td>
+    <td><span class="cp">${d.cat}</span></td>
+    <td style="white-space:normal;min-width:145px;font-size:12px;color:var(--text2)">${d.prod}</td>
+    <td style="color:var(--accent2);white-space:nowrap">${d.modal}</td>
+    <td><span class="badge badge-${d.risiko.toLowerCase()}">${d.risiko}</span></td>
+    <td style="font-size:12px;white-space:nowrap">${d.serap}</td>
+    <td style="color:var(--green);font-weight:600;white-space:nowrap">${d.margin}</td>
+    <td style="font-size:12px;white-space:nowrap">${d.repeat}</td>
+    <td style="font-size:12px;white-space:nowrap">${d.tk}</td>
+    <td style="color:var(--accent3);font-size:12px;white-space:nowrap">${d.bep}</td>
+    <td><div class="sw"><div class="sb"><div class="sf" style="width:${d.score/10*100}%"></div></div><span class="sv">${d.score}</span></div></td>
+  </tr>`).join('');
+}
+renderTable(tableData);
+function setFilter(cat){
+  curFilter=cat;
+  document.querySelectorAll('.fb').forEach(b=>b.classList.toggle('active',b.dataset.filter===cat));
+  filterTable();
+}
+function filterTable(){
+  const q=document.getElementById('searchInput').value.toLowerCase();
+  renderTable(tableData.filter(d=>(curFilter==='all'||d.cat===curFilter)&&(!q||d.name.toLowerCase().includes(q)||d.prod.toLowerCase().includes(q))));
+}
+document.querySelectorAll('.fb').forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.filter)));
+
+// ===== TOP 10 =====
+const rankCls=['r1','r2','r3','r4','r5','r6','r7','r8','r9','r10'];
+const t10List=document.getElementById('top10List');
+top10.forEach((d,i)=>{
+  const c=document.createElement('div');
+  c.className='tc';
+  c.innerHTML=`
+  <div class="th">
+    <div class="rc ${rankCls[i]}">${d.rank}</div>
+    <div class="ti">
+      <div class="tn">${d.name}</div>
+      <div class="tm">
+        <span class="cp">${d.cat}</span>
+        <span style="font-size:12px;color:var(--text3)">${d.modal}</span>
+        <span style="font-size:12px;color:var(--accent3)">BEP ${d.bep}</span>
+        <span style="font-size:12px;color:var(--green)">Laba ${d.laba}</span>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px;flex-shrink:0">
+      <div style="text-align:right">
+        <div style="font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:800;color:var(--accent)">${d.score}</div>
+        <div style="font-size:10px;color:var(--text3)">SKOR</div>
+      </div>
+      <span class="chv">▼</span>
+    </div>
+  </div>
+  <div class="tb">
+    <div class="dg4">
+      <div class="ds"><div class="dsv">${d.modal}</div><div class="dsl">Modal Awal</div></div>
+      <div class="ds"><div class="dsv">${d.bep}</div><div class="dsl">Break Even Point</div></div>
+      <div class="ds"><div class="dsv">${d.omzet}</div><div class="dsl">Estimasi Omzet</div></div>
+      <div class="ds"><div class="dsv">${d.laba}</div><div class="dsl">Laba Bersih</div></div>
+    </div>
+    <div class="ib ii" style="margin-bottom:.75rem"><div class="il">Mengapa Menarik</div>${d.alasan}</div>
+    <div class="g3">
+      <div class="ib iw"><div class="il">Mesin Utama</div>${d.mesin}</div>
+      <div class="ib is"><div class="il">Tenaga Kerja Awal</div>${d.tk}</div>
+      <div class="ib ii" style="font-size:12px"><div class="il">Jalur Distribusi</div>${d.dist}</div>
+    </div>
+    <div style="font-family:'Syne',sans-serif;font-size:11px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.06em;margin:.875rem 0 5px">Simulasi Cashflow Bulanan</div>
+    <table class="stb">
+      <thead><tr><th>Periode</th><th>Omzet/Bln</th><th>HPP/Bln</th><th>Laba Kotor/Bln</th></tr></thead>
+      <tbody>${d.sim.map(s=>`<tr><td>${s.p}</td><td class="sb2">${s.o}</td><td>${s.h}</td><td class="sg">${s.l}</td></tr>`).join('')}</tbody>
+    </table>
+    <div class="g2" style="margin-top:.75rem">
+      <div class="ib id"><div class="il">⚠ Risiko Fatal</div>${d.fatal}</div>
+      <div class="ib is"><div class="il">✓ Strategi Menang Lokal</div>${d.strategi}</div>
+    </div>
+  </div>`;
+  c.querySelector('.th').addEventListener('click',()=>{
+    const b=c.querySelector('.tb'),ch=c.querySelector('.chv');
+    b.classList.toggle('open');ch.classList.toggle('open');
+  });
+  t10List.appendChild(c);
+});
+
+// ===== REKOMENDASI =====
+const rekGrid=document.getElementById('rekGrid');
+rekData.forEach(d=>{
+  rekGrid.innerHTML+=`<div class="rcard">
+    <div class="ri">${d.icon}</div>
+    <div class="rcat">${d.cat}</div>
+    <div class="rn">${d.name}</div>
+    <div class="rd">${d.alasan}</div>
+    <div class="rt">${d.tips}</div>
+  </div>`;
+});
+
+// ===== BATA RINGAN — render setelah DOM siap =====
+// Alur Steps
+const brStepsCont=document.getElementById('br-steps');
+brSteps.forEach((s,i)=>{
+  const w=document.createElement('div');
+  w.innerHTML=`
+  <div class="bsc">
+    <div class="bsh">
+      <div class="bsn" style="background:${s.w}18;border:1px solid ${s.w}35;color:${s.w}">${s.no}</div>
+      <div class="bsi">${s.icon}</div>
+      <div class="bsf">
+        <div class="bst">${s.title}</div>
+        <div class="bsd2">⏱ ${s.dur}</div>
+      </div>
+      <span class="bc">▼</span>
+    </div>
+    <div class="bsb">
+      <p style="font-size:13px;color:var(--text2);margin-bottom:.75rem;line-height:1.7">${s.desc}</p>
+      <div style="font-size:10px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px">Poin Kritis</div>
+      <ul style="list-style:none;display:flex;flex-direction:column;gap:5px">
+        ${s.tips.map(t=>`<li style="display:flex;gap:8px;font-size:12px;color:var(--text2)"><span style="color:${s.w};flex-shrink:0">✓</span>${t}</li>`).join('')}
+      </ul>
+    </div>
+  </div>
+  ${i<brSteps.length-1?'<div class="bco"></div>':''}`;
+  const head=w.querySelector('.bsh');
+  const body=w.querySelector('.bsb');
+  const chev=w.querySelector('.bc');
+  head.addEventListener('click',()=>{body.classList.toggle('open');chev.classList.toggle('open');});
+  brStepsCont.appendChild(w);
+});
+
+// Equipment Table
+const prioStyle={
+  'Wajib':'background:rgba(239,68,68,.1);color:#ef4444;border:1px solid rgba(239,68,68,.25)',
+  'Kritis':'background:rgba(239,68,68,.2);color:#fca5a5;border:1px solid rgba(239,68,68,.45)',
+  'Sangat Dianjurkan':'background:rgba(245,158,11,.1);color:#f59e0b;border:1px solid rgba(245,158,11,.25)',
+  'Dianjurkan':'background:rgba(14,165,233,.1);color:#38bdf8;border:1px solid rgba(14,165,233,.25)',
+  'Pendukung':'background:rgba(100,180,255,.06);color:var(--text3);border:1px solid var(--border)',
+};
+const eqBody=document.getElementById('br-eq-body');
+brEquip.forEach(e=>{
+  eqBody.innerHTML+=`<tr>
+    <td style="font-size:12px;color:var(--text3)">${e.no}</td>
+    <td style="white-space:normal;min-width:155px;font-weight:500;color:var(--text)">${e.nama}</td>
+    <td style="white-space:normal;min-width:200px;font-size:12px;color:var(--text2)">${e.fungsi}</td>
+    <td style="white-space:normal;min-width:145px;font-size:11px;color:var(--text3)">${e.spec}</td>
+    <td style="color:#00d4aa;font-weight:600;white-space:nowrap">${e.baru}</td>
+    <td style="color:var(--text2);font-size:12px;white-space:nowrap">${e.bekas}</td>
+    <td style="font-size:11px;white-space:nowrap">${e.asal}</td>
+    <td><span class="badge" style="${prioStyle[e.prio]||''};font-size:10px;padding:2px 7px">${e.prio}</span></td>
+  </tr>`;
+});
+
+// Biaya Table
+let tMin=0,tMax=0;
+const biayaBody=document.getElementById('br-biaya-body');
+brBiaya.forEach(b=>{
+  tMin+=b.min;tMax+=b.max;
+  biayaBody.innerHTML+=`<tr>
+    <td style="white-space:normal;min-width:195px;font-weight:500;color:var(--text)">${b.kat}</td>
+    <td style="white-space:normal;min-width:230px;font-size:12px;color:var(--text2)">${b.det}</td>
+    <td style="color:#00d4aa;font-weight:600;white-space:nowrap">Rp${b.min} jt</td>
+    <td style="color:#f59e0b;font-weight:600;white-space:nowrap">Rp${b.max} jt</td>
+  </tr>`;
+});
+biayaBody.innerHTML+=`<tr style="background:rgba(0,212,170,.05)">
+  <td colspan="2" style="font-family:'Syne',sans-serif;font-weight:700;color:#fff;padding:12px 14px">TOTAL INVESTASI KESELURUHAN</td>
+  <td style="color:#00d4aa;font-size:15px;font-weight:700;white-space:nowrap">Rp${tMin} jt</td>
+  <td style="color:#f59e0b;font-size:15px;font-weight:700;white-space:nowrap">Rp${tMax} jt</td>
+</tr>`;
+
+// ===== NAVIGASI =====
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const t=document.getElementById('page-'+id);
+  if(t)t.classList.add('active');
+  document.querySelectorAll('.nb[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('.nb[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+
+// BR Sub-tabs
+document.querySelectorAll('.btb[data-brtab]').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.bp').forEach(p=>p.classList.remove('active'));
+    document.querySelectorAll('.btb').forEach(b=>b.classList.remove('active'));
+    const p=document.getElementById('br-panel-'+btn.dataset.brtab);
+    if(p)p.classList.add('active');
+    btn.classList.add('active');
+  });
+});
+
+// Progress bar
+window.addEventListener('scroll',()=>{
+  const h=document.documentElement;
+  document.getElementById('pt').style.width=Math.min((h.scrollTop/(h.scrollHeight-h.clientHeight))*100,100)+'%';
+});
+</script>
+</body>
+</html>
